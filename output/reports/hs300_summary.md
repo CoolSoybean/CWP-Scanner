@@ -1,32 +1,32 @@
 CWP Daily Scan | HS300
-2026-12-02
+2026-12-03
 
-ENTRY: 7 | READY: 90 | WATCH: 106
+ENTRY: 3 | READY: 79 | WATCH: 116
 
 NEW ENTRY
-000157  2B  Bullish Zhongshu
-600031  2B  Bullish Zhongshu
-600309  2B  Bull Trend
-600584  BRK  Bear Trend
-600809  BRK  Bull Trend
-601872  BRK  Bear Trend
+000568  3B  Bullish Zhongshu
+600118  3B  Bear Trend
+601360  BRK  Bear Trend
 
 NEW READY
-000596  3B  Bull Trend
-300418  3S  Bear Trend
-688506  3B  Bullish Zhongshu
-601058  2B  Neutral Zhongshu
+000988  3B  Bear Trend
+001965  3B  Bull Trend
+002352  3S  Bull Trend
+600585  3S  Bear Trend
+600115  2S  Bull Trend
+600926  2B  Bull Trend
+601111  2S  Bull Trend
+601788  2S  Bearish Zhongshu
+688271  2S  Neutral Zhongshu
 
 DROPPED
-002236  NONE  Bear Trend
-002648  NONE  Bear Trend
-300033  NONE  Bear Trend
-300251  NONE  Bear Trend
-300502  NONE  Bear Trend
-600026  NONE  Bear Trend
-600111  NONE  Bear Trend
-600426  NONE  Bear Trend
-601360  NONE  Bear Trend
-603296  NONE  Bear Trend
-688072  NONE  Bear Trend
-688111  NONE  Bear Trend
+001280  NONE  Bear Trend
+002304  NONE  Bear Trend
+002353  NONE  Bear Trend
+002460  NONE  Bear Trend
+002709  NONE  Bear Trend
+300896  NONE  Bear Trend
+600016  NONE  Bear Trend
+600039  NONE  Bear Trend
+600183  NONE  Bear Trend
+600219  NONE  Bear Trend
