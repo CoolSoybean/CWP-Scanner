@@ -1,5 +1,5 @@
 symbol,market,signal_date,close,status,status_rank,setup,regime,wyckoff,trigger,direction,zs_zd,zs_zg,entry_price,sl,tp1,tp2,name,sector,notes,engine_version
-GEN,SP500,2026-12-03,31.31999969482422,ENTRY,3,3B,Neutral Zhongshu,Neutral,Bull Micro BOS,LONG,29.25,30.96,31.32,30.43,33.11,34.0,Gen Digital,Information Technology,,1.8.5-source-port
+GEN,SP500,2026-12-03,31.31999969482422,ENTRY,3,3B,Neutral Zhongshu,Neutral,Bull Micro BOS,LONG,29.25,30.96,31.32,30.43,33.1,33.99,Gen Digital,Information Technology,,1.8.5-source-port
 JBHT,SP500,2026-12-03,238.92999267578125,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,222.94,233.96,238.93,231.27,254.24,261.9,J.B. Hunt,Industrials,,1.8.5-source-port
 ODFL,SP500,2026-12-03,185.42999267578125,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,169.65,176.4,185.43,175.74,204.8,214.49,Old Dominion,Industrials,,1.8.5-source-port
 XYL,SP500,2026-12-03,100.12000274658203,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,92.3,96.9,100.12,95.76,108.83,113.19,Xylem Inc.,Industrials,,1.8.5-source-port
@@ -11,11 +11,13 @@ CSCO,SP500,2026-12-03,109.05999755859375,ENTRY,3,BRK,Bear Trend,Neutral,Bull Mic
 DD,SP500,2026-12-03,160.27000427246094,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,144.14,158.21,160.27,152.02,176.78,185.03,DuPont,Industrials,,1.8.5-source-port
 DIS,SP500,2026-12-03,129.9499969482422,ENTRY,3,BRK,Bull Trend,Neutral,Bull Micro BOS,LONG,116.13,120.8,129.95,119.89,150.07,160.13,Walt Disney Company (The),Communication Services,,1.8.5-source-port
 DRI,SP500,2026-12-03,243.97999572753906,ENTRY,3,BRK,Bull Trend,Neutral,Bull Micro BOS,LONG,225.01,233.98,243.98,232.21,267.51,279.28,Darden Restaurants,Consumer Discretionary,,1.8.5-source-port
-FISV,SP500,2026-12-03,55.13999938964844,ENTRY,3,BRK_SHORT,Bearish Zhongshu,Neutral,Bear Micro BOS,SHORT,55.66,62.07,55.14,56.32,52.79,51.61,Fiserv,Financials,,1.8.5-source-port
+FISV,SP500,2026-12-03,55.13999938964844,ENTRY,3,BRK_SHORT,Bearish Zhongshu,Neutral,Bear Micro BOS,SHORT,55.66,62.07,55.14,56.72,51.99,50.41,Fiserv,Financials,,1.8.5-source-port
+GEV,SP500,2026-12-03,841.3900146484375,ENTRY,3,BRK,Bear Trend,Neutral,Bull Micro BOS,LONG,747.0,806.49,841.39,791.6,940.96,990.75,GE Vernova,Industrials,,1.8.5-source-port
 HRL,SP500,2026-12-03,19.510000228881836,ENTRY,3,BRK_SHORT,Bull Trend,Neutral,Bear Micro BOS,SHORT,21.68,23.15,19.51,21.9,14.72,12.33,Hormel Foods,Consumer Staples,,1.8.5-source-port
 HUBB,SP500,2026-12-03,454.9200134277344,ENTRY,3,BRK,Bear Trend,Neutral,Bull Micro BOS,LONG,435.91,447.52,454.92,443.02,478.73,490.63,Hubbell Incorporated,Industrials,,1.8.5-source-port
 HWM,SP500,2026-12-03,231.35000610351562,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,224.88,225.55,231.35,223.03,247.99,256.31,Howmet Aerospace,Industrials,,1.8.5-source-port
-LNT,SP500,2026-12-03,73.86000061035156,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,70.71,73.47,73.86,72.73,76.13,77.26,Alliant Energy,Utilities,,1.8.5-source-port
+LII,SP500,2026-12-03,363.1499938964844,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,351.34,354.07,363.15,346.24,396.97,413.88,Lennox International,Industrials,,1.8.5-source-port
+LNT,SP500,2026-12-03,73.86000061035156,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,70.71,73.47,73.86,72.73,76.12,77.25,Alliant Energy,Utilities,,1.8.5-source-port
 ABNB,SP500,2026-12-03,182.17999267578125,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,169.12,179.13,,,,,Airbnb,Consumer Discretionary,,1.8.5-source-port
 ADBE,SP500,2026-12-03,217.80999755859375,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,231.82,237.0,,,,,Adobe Inc.,Information Technology,,1.8.5-source-port
 ALB,SP500,2026-12-03,85.76000213623047,READY,2,3S,Bear Trend,Neutral,Bull Micro BOS,SHORT,89.77,102.28,,,,,Albemarle Corporation,Materials,,1.8.5-source-port
@@ -51,18 +53,19 @@ FSLR,SP500,2026-12-03,153.22000122070312,READY,2,3S,Bear Trend,Distribution,Wait
 FTNT,SP500,2026-12-03,164.5800018310547,READY,2,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,127.58,139.03,,,,,Fortinet,Information Technology,,1.8.5-source-port
 GL,SP500,2026-12-03,154.0500030517578,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,155.07,157.98,,,,,Globe Life,Financials,,1.8.5-source-port
 GS,SP500,2026-12-03,842.5700073242188,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,854.45,859.2,,,,,Goldman Sachs,Financials,,1.8.5-source-port
+GWW,SP500,2026-12-03,1448.989990234375,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,1439.39,1457.48,,,,,W. W. Grainger,Industrials,,1.8.5-source-port
 HBAN,SP500,2026-12-03,14.34000015258789,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,14.82,15.17,,,,,Huntington Bancshares,Financials,,1.8.5-source-port
 HON,SP500,2026-12-03,237.32000732421875,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,211.58,213.5,,,,,Honeywell Technologies,Industrials,,1.8.5-source-port
 HOOD,SP500,2026-12-03,73.19999694824219,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,75.51,86.15,,,,,Robinhood Markets,Financials,,1.8.5-source-port
-HST,SP500,2026-12-03,25.655000686645508,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,24.04,25.29,,,,,Host Hotels & Resorts,Real Estate,,1.8.5-source-port
+HST,SP500,2026-12-03,25.65999984741211,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,24.04,25.29,,,,,Host Hotels & Resorts,Real Estate,,1.8.5-source-port
 HSY,SP500,2026-12-03,176.9600067138672,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,171.77,175.75,,,,,Hershey Company (The),Consumer Staples,,1.8.5-source-port
-IDXX,SP500,2026-12-03,712.0449829101562,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,672.72,713.11,,,,,Idexx Laboratories,Health Care,,1.8.5-source-port
+IDXX,SP500,2026-12-03,712.0499877929688,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,672.72,713.11,,,,,Idexx Laboratories,Health Care,,1.8.5-source-port
 INTU,SP500,2026-12-03,272.510009765625,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,333.72,351.39,,,,,Intuit,Information Technology,,1.8.5-source-port
 IR,SP500,2026-12-03,88.47000122070312,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,78.0,80.78,,,,,Ingersoll Rand,Industrials,,1.8.5-source-port
 ISRG,SP500,2026-12-03,419.0,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,431.19,432.85,,,,,Intuitive Surgical,Health Care,,1.8.5-source-port
 ITW,SP500,2026-12-03,285.6499938964844,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,272.89,276.19,,,,,Illinois Tool Works,Industrials,,1.8.5-source-port
 IVZ,SP500,2026-12-03,29.360000610351562,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,28.2,29.26,,,,,Invesco,Financials,,1.8.5-source-port
-J,SP500,2026-12-03,154.17999267578125,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,142.15,145.05,,,,,Jacobs Solutions,Industrials,,1.8.5-source-port
+J,SP500,2026-12-03,154.17999267578125,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,141.81,145.05,,,,,Jacobs Solutions,Industrials,,1.8.5-source-port
 KEY,SP500,2026-12-03,19.469999313354492,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,19.5,20.39,,,,,KeyCorp,Financials,,1.8.5-source-port
 KVUE,SP500,2026-10-30,19.309999465942383,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,17.44,18.08,,,,,Kenvue,Consumer Staples,,1.8.5-source-port
 LOW,SP500,2026-12-03,238.0800018310547,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,211.0,223.91,,,,,Lowe's,Consumer Discretionary,,1.8.5-source-port
@@ -84,6 +87,7 @@ PEG,SP500,2026-12-03,76.80000305175781,READY,2,3B,Bull Trend,Neutral,Bull Micro 
 PFE,SP500,2026-12-03,28.31999969482422,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,28.8,28.92,,,,,Pfizer,Health Care,,1.8.5-source-port
 PG,SP500,2026-12-03,175.14999389648438,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,167.49,170.52,,,,,Procter & Gamble,Consumer Staples,,1.8.5-source-port
 PGR,SP500,2026-12-03,228.3699951171875,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,224.17,224.73,,,,,Progressive Corporation,Financials,,1.8.5-source-port
+PKG,SP500,2026-12-03,245.8699951171875,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,233.65,242.63,,,,,Packaging Corporation of America,Materials,,1.8.5-source-port
 PLTR,SP500,2026-12-03,181.77000427246094,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,152.6,175.41,,,,,Palantir Technologies,Information Technology,,1.8.5-source-port
 PTC,SP500,2026-12-03,196.60000610351562,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,194.76,196.05,,,,,PTC Inc.,Information Technology,,1.8.5-source-port
 STT,SP500,2026-12-03,164.24000549316406,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,165.54,166.88,,,,,State Street Corporation,Financials,,1.8.5-source-port
@@ -122,6 +126,7 @@ CRH,SP500,2026-12-03,96.44000244140625,READY,2,2S,Bullish Zhongshu,Neutral,Waiti
 D,SP500,2026-12-03,69.83000183105469,READY,2,2S,Bullish Zhongshu,Neutral,Bull Micro BOS,SHORT,66.12,66.81,,,,,Dominion Energy,Utilities,,1.8.5-source-port
 DAL,SP500,2026-12-03,84.0,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,84.28,85.47,,,,,Delta Air Lines,Industrials,,1.8.5-source-port
 DECK,SP500,2026-12-03,80.9800033569336,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,84.49,88.27,,,,,Deckers Brands,Consumer Discretionary,,1.8.5-source-port
+DG,SP500,2026-12-03,134.02000427246094,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,133.0,134.13,,,,,Dollar General,Consumer Staples,,1.8.5-source-port
 DHI,SP500,2026-12-03,147.10000610351562,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,143.01,144.86,,,,,D. R. Horton,Consumer Discretionary,,1.8.5-source-port
 DOW,SP500,2026-12-03,29.34000015258789,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,29.58,30.34,,,,,Dow Inc.,Materials,,1.8.5-source-port
 EQT,SP500,2026-12-03,51.38999938964844,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,53.12,53.23,,,,,EQT Corporation,Energy,,1.8.5-source-port
@@ -170,5 +175,6 @@ UDR,SP500,2026-12-03,37.06999969482422,READY,2,2S,Bull Trend,Neutral,Bull Micro 
 USB,SP500,2026-12-03,56.939998626708984,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,58.81,59.17,,,,,U.S. Bancorp,Financials,,1.8.5-source-port
 V,SP500,2026-12-03,430.3299865722656,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,400.74,414.6,,,,,Visa Inc.,Financials,,1.8.5-source-port
 VEEV,SP500,2026-12-03,267.4800109863281,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,279.02,282.81,,,,,Veeva Systems,Health Care,,1.8.5-source-port
+VMC,SP500,2026-12-03,290.04998779296875,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,270.4,295.37,,,,,Vulcan Materials Company,Materials,,1.8.5-source-port
 WMB,SP500,2026-12-03,73.83000183105469,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,69.73,72.9,,,,,Williams Companies,Energy,,1.8.5-source-port
 XOM,SP500,2026-12-03,161.3699951171875,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,159.11,166.03,,,,,ExxonMobil,Energy,,1.8.5-source-port
