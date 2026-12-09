@@ -1,26 +1,33 @@
 CWP Daily Scan | SP500
-2026-12-08
+2026-12-09
 
-ENTRY: 9 | READY: 176 | WATCH: 312
+ENTRY: 23 | READY: 166 | WATCH: 308
 
 NEW ENTRY
-DAL  3S  Bearish Zhongshu
-FISV  3S  Bear Trend
-AXON  2B  Bullish Zhongshu
-DECK  2S  Bearish Zhongshu
-MCO  2B  Bear Trend
-UAL  2S  Bearish Zhongshu
-CLX  BRK  Bull Trend
-NDAQ  BRK  Bull Trend
-TSCO  BRK_SHORT  Bull Trend
+FDS  3B  Bullish Zhongshu
+AMCR  2S  Bearish Zhongshu
+CNC  2S  Bear Trend
+CRH  2S  Neutral Zhongshu
+IP  2S  Bear Trend
+LYB  2S  Bear Trend
+PHM  2S  Bearish Zhongshu
+PNR  2S  Bull Trend
+PPG  2S  Neutral Zhongshu
+TFC  2S  Bear Trend
+VMC  2S  Bearish Zhongshu
+BR  BRK  Bullish Zhongshu
+CMCSA  BRK  Bullish Zhongshu
+JKHY  BRK_SHORT  Bearish Zhongshu
+NVDA  BRK_SHORT  Bear Trend
+… and 7 more
 
 NEW READY
-ADI  3S  Bear Trend
-GEV  3S  Bearish Zhongshu
-MSI  3B  Bull Trend
-UPS  3B  Bull Trend
-AMD  2S  Bear Trend
-ECHO  2S  Bear Trend
-EQIX  2S  Bear Trend
-TPL  2B  Bear Trend
-WAB  2S  Bear Trend
+APP  3B  Bull Trend
+CSGP  3B  Bull Trend
+GIS  3S  Bear Trend
+DOV  2S  Neutral Zhongshu
+GOOG  2B  Bear Trend
+GOOGL  2B  Bear Trend
+JNJ  2S  Bearish Zhongshu
+MDT  2S  Bull Trend
+STLD  2S  Bear Trend
