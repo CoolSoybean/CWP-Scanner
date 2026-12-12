@@ -1,34 +1,40 @@
 CWP Daily Scan | SP500
-2026-12-10
+2026-12-12
 
-ENTRY: 19 | READY: 171 | WATCH: 307
+ENTRY: 37 | READY: 141 | WATCH: 319
 
 NEW ENTRY
-AIG  2S  Bull Trend
-BALL  2S  Neutral Zhongshu
-GEHC  2S  Bearish Zhongshu
-NTRS  2S  Bear Trend
-PEP  2S  Bearish Zhongshu
-PLTR  2B  Bullish Zhongshu
-PPL  2S  Bearish Zhongshu
-UBER  2S  Bearish Zhongshu
-USB  2S  Bearish Zhongshu
-AEE  BRK_SHORT  Bearish Zhongshu
-BKNG  BRK  Bear Trend
-CASY  BRK  Bullish Zhongshu
-GE  BRK  Bullish Zhongshu
-ICE  BRK  Bull Trend
-LUV  BRK_SHORT  Bull Trend
+AAPL  3S  Bearish Zhongshu
+AEP  3S  Bull Trend
+DTE  3S  Bearish Zhongshu
+DUK  3S  Bull Trend
+KDP  3S  Bear Trend
+NI  3S  Bearish Zhongshu
+PNW  3S  Bearish Zhongshu
+CF  2S  Bearish Zhongshu
+CPAY  2S  Bearish Zhongshu
+D  2S  Bearish Zhongshu
+EQT  2S  Bearish Zhongshu
+HLT  2S  Bullish Zhongshu
+HRL  2S  Bear Trend
+NEE  2S  Bearish Zhongshu
+SLB  2S  Bear Trend
+… and 22 more
 
 NEW READY
-AWK  3B  Bull Trend
-CRM  3S  Bear Trend
-IBKR  3B  Bear Trend
-ACGL  2S  Bull Trend
-CAH  2S  Neutral Zhongshu
-CRWD  2B  Bullish Zhongshu
-EBAY  2S  Bearish Zhongshu
-KIM  2S  Neutral Zhongshu
-NRG  2B  Bullish Zhongshu
-STX  2B  Bullish Zhongshu
-UNP  2S  Neutral Zhongshu
+AMAT  3S  Bearish Zhongshu
+CB  3S  Bearish Zhongshu
+CRH  3S  Bearish Zhongshu
+CSX  3S  Bearish Zhongshu
+EVRG  3S  Bearish Zhongshu
+EXC  3S  Bear Trend
+FERG  3S  Bearish Zhongshu
+FITB  3S  Bear Trend
+GPN  3S  Bearish Zhongshu
+HD  3S  Bearish Zhongshu
+IRM  3S  Bear Trend
+LRCX  3S  Bear Trend
+MDLZ  3S  Bearish Zhongshu
+ROK  3S  Bearish Zhongshu
+SYK  3S  Bear Trend
+… and 10 more
