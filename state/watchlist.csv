@@ -460,234 +460,240 @@ YUM,SP500,2026-12-11,169.1300048828125,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,
 ZBH,SP500,2026-12-11,106.69000244140625,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,99.7,109.32,,,,,Zimmer Biomet,Health Care,,1.8.5-source-port,2026-12-05,5,WATCH,WATCH,1,2026-12-12
 ZBRA,SP500,2026-12-11,307.6199951171875,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,311.07,335.0,,,,,Zebra Technologies,Information Technology,,1.8.5-source-port,2026-11-20,15,WATCH,WATCH,3,2026-12-12
 ZTS,SP500,2026-12-11,81.4000015258789,WATCH,1,NONE,Bear Trend,Neutral,Waiting,,78.8,81.74,,,,,Zoetis,Health Care,,1.8.5-source-port,2026-11-20,15,WATCH,WATCH,3,2026-12-12
-300999,HS300,2026-12-14,25.58,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,23.97,25.24,25.58,25.11,26.52,26.99,金龙鱼,nan,,1.8.5-source-port,2026-11-18,14,ENTRY,ENTRY,3,2026-12-15
-600009,HS300,2026-12-14,25.3,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,23.88,24.91,25.3,24.84,26.23,26.69,上海机场,nan,,1.8.5-source-port,2026-12-12,2,READY,ENTRY,3,2026-12-15
-601668,HS300,2026-12-14,4.84,ENTRY,3,3B,Neutral Zhongshu,Neutral,Bull Micro BOS,LONG,4.52,4.68,4.84,4.67,5.18,5.35,中国建筑,nan,,1.8.5-source-port,2026-12-11,3,READY,ENTRY,3,2026-12-15
-688271,HS300,2026-12-14,119.52,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,110.24,117.63,119.52,116.61,125.34,128.25,联影医疗,nan,,1.8.5-source-port,2026-11-12,17,ENTRY,ENTRY,3,2026-12-15
-000963,HS300,2026-12-14,24.88,ENTRY,3,2B,Bear Trend,Neutral,Bull Micro BOS,LONG,25.65,26.86,24.88,23.86,26.91,27.93,华东医药,nan,,1.8.5-source-port,2026-12-15,1,NONE,ENTRY,3,2026-12-15
-002558,HS300,2026-12-14,19.65,ENTRY,3,BRK,Bear Trend,Neutral,Bull Micro BOS,LONG,18.74,19.49,19.65,19.21,20.52,20.96,巨人网络,nan,,1.8.5-source-port,2026-12-15,1,NONE,ENTRY,3,2026-12-15
-300896,HS300,2026-12-14,89.26,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,87.2,88.12,89.26,86.34,95.1,98.02,爱美客,nan,,1.8.5-source-port,2026-12-12,2,WATCH,ENTRY,3,2026-12-15
-601058,HS300,2026-12-14,13.25,ENTRY,3,BRK,Bullish Zhongshu,Distrib Watch,Bull Micro BOS,LONG,11.87,12.85,13.25,12.75,14.26,14.76,赛轮轮胎,nan,,1.8.5-source-port,2026-11-30,8,WATCH,ENTRY,3,2026-12-15
-601186,HS300,2026-12-14,6.12,ENTRY,3,BRK,Bear Trend,Neutral,Bull Micro BOS,LONG,5.81,5.92,6.12,5.86,6.64,6.9,中国铁建,nan,,1.8.5-source-port,2026-12-15,1,NONE,ENTRY,3,2026-12-15
-601877,HS300,2026-12-14,23.45,ENTRY,3,BRK,Bear Trend,Neutral,Bull Micro BOS,LONG,22.18,23.25,23.45,22.95,24.44,24.94,正泰电器,nan,,1.8.5-source-port,2026-12-15,1,NONE,ENTRY,3,2026-12-15
-688009,HS300,2026-12-14,5.29,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,5.04,5.18,5.29,5.07,5.72,5.94,中国通号,nan,,1.8.5-source-port,2026-11-19,13,WATCH,ENTRY,3,2026-12-15
-300476,HS300,2026-12-14,128.35,READY,2,SPR,Bearish Zhongshu,Accumulation,Waiting,LONG,121.0,148.5,,,,,胜宏科技,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,2,2026-12-15
-000100,HS300,2026-12-14,4.9,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,4.69,4.72,,,,,TCL科技,nan,,1.8.5-source-port,2026-11-26,9,READY,READY,3,2026-12-15
-000596,HS300,2026-12-14,112.92,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,99.08,100.5,,,,,古井贡酒,nan,,1.8.5-source-port,2026-12-02,7,READY,READY,2,2026-12-15
-000617,HS300,2026-12-14,6.3,READY,2,3B,Bear Trend,Neutral,Bull Micro BOS,LONG,6.2,6.28,,,,,中油资本,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,3,2026-12-15
-000776,HS300,2026-12-14,19.27,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,19.01,19.38,,,,,广发证券,nan,,1.8.5-source-port,2026-11-18,14,READY,READY,2,2026-12-15
-000792,HS300,2026-12-14,24.06,READY,2,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,21.7,23.3,,,,,盐湖股份,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,3,2026-12-15
-000895,HS300,2026-12-14,27.94,READY,2,3B,Bull Trend,Distribution,Bull Micro BOS,LONG,24.83,25.13,,,,,双汇发展,nan,,1.8.5-source-port,2026-10-26,29,READY,READY,2,2026-12-15
-001965,HS300,2026-12-14,10.82,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,10.38,10.5,,,,,招商公路,nan,,1.8.5-source-port,2026-11-06,21,READY,READY,2,2026-12-15
-002001,HS300,2026-12-14,25.77,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,24.66,25.4,,,,,新和成,nan,,1.8.5-source-port,2026-12-15,1,NONE,READY,2,2026-12-15
-002028,HS300,2026-12-14,98.68,READY,2,3S,Bear Trend,Neutral,Bear Micro BOS,SHORT,101.22,115.0,,,,,思源电气,nan,,1.8.5-source-port,2026-12-12,2,READY,READY,2,2026-12-15
-002142,HS300,2026-12-14,35.08,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,34.21,35.08,,,,,宁波银行,nan,,1.8.5-source-port,2026-12-02,7,READY,READY,3,2026-12-15
-002230,HS300,2026-12-14,35.46,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,36.0,37.44,,,,,科大讯飞,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-002475,HS300,2026-12-14,45.42,READY,2,3S,Bear Trend,Distribution,Bear Micro BOS,SHORT,45.6,50.7,,,,,立讯精密,nan,,1.8.5-source-port,2026-12-02,7,READY,READY,2,2026-12-15
-002602,HS300,2026-12-14,11.37,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,10.77,10.93,,,,,世纪华通,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-002648,HS300,2026-12-14,25.45,READY,2,3B,Bear Trend,Neutral,Bull Micro BOS,LONG,24.3,24.8,,,,,卫星化学,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-002714,HS300,2026-12-14,44.37,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,42.01,42.96,,,,,牧原股份,nan,,1.8.5-source-port,2026-11-10,19,READY,READY,3,2026-12-15
-002938,HS300,2026-12-14,43.75,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,45.51,54.55,,,,,鹏鼎控股,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-300015,HS300,2026-12-14,9.21,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,8.55,9.18,,,,,爱尔眼科,nan,,1.8.5-source-port,2026-12-08,4,ENTRY,READY,3,2026-12-15
-300274,HS300,2026-12-14,68.17,READY,2,3S,Bear Trend,Distribution,Waiting,SHORT,69.41,79.89,,,,,阳光电源,nan,,1.8.5-source-port,2026-11-23,12,READY,READY,2,2026-12-15
-300413,HS300,2026-12-14,23.78,READY,2,3S,Bear Trend,Neutral,Bear Micro BOS,SHORT,25.36,27.12,,,,,芒果超媒,nan,,1.8.5-source-port,2026-11-10,19,READY,READY,2,2026-12-15
-300418,HS300,2026-12-14,33.95,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,37.12,37.62,,,,,昆仑万维,nan,,1.8.5-source-port,2026-12-02,7,READY,READY,2,2026-12-15
-300442,HS300,2026-12-14,47.63,READY,2,3S,Bear Trend,Neutral,Bear Micro BOS,SHORT,49.33,50.53,,,,,润泽科技,nan,,1.8.5-source-port,2026-11-16,16,READY,READY,2,2026-12-15
-300661,HS300,2026-12-14,67.09,READY,2,3S,Bear Trend,Neutral,Bear Micro BOS,SHORT,72.93,85.89,,,,,圣邦股份,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-300760,HS300,2026-12-14,185.02,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,176.52,183.46,,,,,迈瑞医疗,nan,,1.8.5-source-port,2026-11-16,16,READY,READY,3,2026-12-15
-300866,HS300,2026-12-14,126.69,READY,2,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,113.32,115.0,,,,,安克创新,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,3,2026-12-15
-600018,HS300,2026-12-14,5.92,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,5.78,5.85,,,,,上港集团,nan,,1.8.5-source-port,2026-11-11,18,READY,READY,2,2026-12-15
-600066,HS300,2026-12-14,31.89,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,30.65,30.8,,,,,宇通客车,nan,,1.8.5-source-port,2026-12-03,6,READY,READY,2,2026-12-15
-600426,HS300,2026-12-14,18.83,READY,2,3B,Bullish Zhongshu,Accumulation,Waiting,LONG,17.9,18.62,,,,,华鲁恒升,nan,,1.8.5-source-port,2026-12-15,1,NONE,READY,2,2026-12-15
-600436,HS300,2026-12-14,145.9,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,128.36,129.49,,,,,片仔癀,nan,,1.8.5-source-port,2026-11-17,15,READY,READY,3,2026-12-15
-600519,HS300,2026-12-14,1539.8,READY,2,3B,Bull Trend,Neutral,Bull Micro BOS,LONG,1452.99,1480.6,,,,,贵州茅台,nan,,1.8.5-source-port,2026-11-16,16,READY,READY,2,2026-12-15
-600845,HS300,2026-12-14,16.64,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,16.61,16.65,,,,,宝信软件,nan,,1.8.5-source-port,2026-12-11,3,ENTRY,READY,3,2026-12-15
-600887,HS300,2026-12-14,34.72,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,32.45,33.78,,,,,伊利股份,nan,,1.8.5-source-port,2026-11-24,11,WATCH,READY,2,2026-12-15
-600938,HS300,2026-12-14,29.26,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,31.1,31.37,,,,,中国海油,nan,,1.8.5-source-port,2026-10-12,38,READY,READY,2,2026-12-15
-600941,HS300,2026-12-14,105.0,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,101.35,103.0,,,,,中国移动,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-601021,HS300,2026-12-14,46.3,READY,2,3B,Bullish Zhongshu,Distrib Watch,Waiting,LONG,42.57,45.05,,,,,春秋航空,nan,,1.8.5-source-port,2026-12-07,5,ENTRY,READY,3,2026-12-15
-601066,HS300,2026-12-14,21.45,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,21.53,22.35,,,,,中信建投,nan,,1.8.5-source-port,2026-12-12,2,READY,READY,2,2026-12-15
-601138,HS300,2026-12-14,37.05,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,37.41,46.49,,,,,工业富联,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,2,2026-12-15
-601238,HS300,2026-12-14,4.45,READY,2,3S,Bear Trend,Neutral,Bull Micro BOS,SHORT,4.3,4.5,,,,,广汽集团,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,2,2026-12-15
-601288,HS300,2026-12-14,7.39,READY,2,3S,Bull Trend,Neutral,Waiting,SHORT,7.51,7.64,,,,,农业银行,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-601318,HS300,2026-12-14,54.8,READY,2,3B,Bull Trend,Distribution,Waiting,LONG,53.67,54.79,,,,,中国平安,nan,,1.8.5-source-port,2026-11-05,22,READY,READY,3,2026-12-15
-601698,HS300,2026-12-14,20.38,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,20.7,21.51,,,,,中国卫通,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-601727,HS300,2026-12-14,6.28,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,5.93,6.22,,,,,上海电气,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,3,2026-12-15
-601857,HS300,2026-12-14,11.9,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,12.19,12.66,,,,,中国石油,nan,,1.8.5-source-port,2026-12-03,6,READY,READY,2,2026-12-15
-601888,HS300,2026-12-14,54.03,READY,2,3B,Bear Trend,Neutral,Bull Micro BOS,LONG,50.48,51.8,,,,,中国中免,nan,,1.8.5-source-port,2026-10-27,28,READY,READY,3,2026-12-15
-601939,HS300,2026-12-14,11.58,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,11.88,12.06,,,,,建设银行,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-601988,HS300,2026-12-14,6.87,READY,2,3S,Bull Trend,Neutral,Waiting,SHORT,6.96,7.13,,,,,中国银行,nan,,1.8.5-source-port,2026-11-24,11,WATCH,READY,2,2026-12-15
-603288,HS300,2026-12-14,37.01,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,34.91,36.52,,,,,海天味业,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,3,2026-12-15
-603369,HS300,2026-12-14,33.71,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,31.8,33.18,,,,,今世缘,nan,,1.8.5-source-port,2026-11-26,9,READY,READY,2,2026-12-15
-603893,HS300,2026-12-14,213.37,READY,2,3S,Bull Trend,Distrib Watch,Bear Micro BOS,SHORT,218.1,237.37,,,,,瑞芯微,nan,,1.8.5-source-port,2026-11-24,11,READY,READY,2,2026-12-15
-688012,HS300,2026-12-14,262.83,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,236.32,266.33,,,,,中微公司,nan,,1.8.5-source-port,2026-11-24,11,READY,READY,3,2026-12-15
-688111,HS300,2026-12-14,211.26,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,220.0,226.18,,,,,金山办公,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-000166,HS300,2026-12-14,4.29,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,4.31,4.4,,,,,申万宏源,nan,,1.8.5-source-port,2026-11-26,9,READY,READY,2,2026-12-15
-000333,HS300,2026-12-14,93.81,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,83.85,86.73,,,,,美的集团,nan,,1.8.5-source-port,2026-11-24,11,READY,READY,2,2026-12-15
-000725,HS300,2026-12-14,4.4,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,4.26,4.6,,,,,京东方A,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,3,2026-12-15
-000938,HS300,2026-12-14,24.9,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,22.77,26.44,,,,,紫光股份,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-000988,HS300,2026-12-14,68.59,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,67.04,72.14,,,,,华工科技,nan,,1.8.5-source-port,2026-12-03,6,READY,READY,2,2026-12-15
-002050,HS300,2026-12-14,33.96,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,32.41,34.25,,,,,三花智控,nan,,1.8.5-source-port,2026-11-04,23,READY,READY,3,2026-12-15
-002352,HS300,2026-12-14,33.84,READY,2,2S,Bull Trend,Neutral,Bull Micro BOS,SHORT,32.5,33.18,,,,,顺丰控股,nan,,1.8.5-source-port,2026-11-09,20,READY,READY,2,2026-12-15
-002371,HS300,2026-12-14,517.01,READY,2,2B,Bearish Zhongshu,Neutral,Bear Micro BOS,LONG,564.5,570.0,,,,,北方华创,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,2,2026-12-15
-002463,HS300,2026-12-14,78.15,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,76.94,95.91,,,,,沪电股份,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,2,2026-12-15
-002920,HS300,2026-12-14,78.69,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,80.18,81.23,,,,,德赛西威,nan,,1.8.5-source-port,2026-11-25,10,READY,READY,2,2026-12-15
-300014,HS300,2026-12-14,40.97,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,46.78,52.19,,,,,亿纬锂能,nan,,1.8.5-source-port,2026-11-05,22,READY,READY,3,2026-12-15
-300033,HS300,2026-12-14,198.33,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,195.0,203.91,,,,,同花顺,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-300124,HS300,2026-12-14,57.1,READY,2,2S,Bullish Zhongshu,Neutral,Bull Micro BOS,SHORT,51.67,52.83,,,,,汇川技术,nan,,1.8.5-source-port,2026-11-19,13,READY,READY,2,2026-12-15
-300832,HS300,2026-12-14,60.85,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,56.68,61.78,,,,,新产业,nan,,1.8.5-source-port,2026-11-12,17,ENTRY,READY,3,2026-12-15
-301236,HS300,2026-12-14,36.57,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,36.4,36.69,,,,,软通动力,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,3,2026-12-15
-302132,HS300,2026-12-14,50.41,READY,2,2S,Bear Trend,Distribution,Waiting,SHORT,61.38,61.5,,,,,中航成飞,nan,,1.8.5-source-port,2026-10-27,28,READY,READY,3,2026-12-15
-600016,HS300,2026-12-14,3.49,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,3.42,3.45,,,,,民生银行,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,2,2026-12-15
-600029,HS300,2026-12-14,5.17,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,4.98,5.0,,,,,南方航空,nan,,1.8.5-source-port,2026-11-06,21,READY,READY,2,2026-12-15
-600030,HS300,2026-12-14,25.44,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,25.3,25.47,,,,,中信证券,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,2,2026-12-15
-600118,HS300,2026-12-14,49.32,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,48.1,52.79,,,,,中国卫星,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-600176,HS300,2026-12-14,28.65,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,27.71,31.48,,,,,中国巨石,nan,,1.8.5-source-port,2026-12-03,6,READY,READY,2,2026-12-15
-600372,HS300,2026-12-14,10.51,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,10.9,10.91,,,,,中航机载,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-600584,HS300,2026-12-14,55.4,READY,2,2B,Bullish Zhongshu,Neutral,Bear Micro BOS,LONG,47.8,57.89,,,,,长电科技,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-600760,HS300,2026-12-14,42.0,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,46.47,46.74,,,,,中航沈飞,nan,,1.8.5-source-port,2026-11-05,22,READY,READY,2,2026-12-15
-600795,HS300,2026-12-14,5.34,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,5.3,5.35,,,,,国电电力,nan,,1.8.5-source-port,2026-11-19,13,READY,READY,2,2026-12-15
-600900,HS300,2026-12-14,30.6,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,29.98,30.1,,,,,长江电力,nan,,1.8.5-source-port,2026-11-05,22,READY,READY,2,2026-12-15
-601117,HS300,2026-12-14,7.22,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,7.1,7.11,,,,,中国化学,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-601169,HS300,2026-12-14,6.21,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,6.04,6.28,,,,,北京银行,nan,,1.8.5-source-port,2026-11-23,12,READY,READY,2,2026-12-15
-601229,HS300,2026-12-14,8.49,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,8.22,8.59,,,,,上海银行,nan,,1.8.5-source-port,2026-11-30,8,READY,READY,2,2026-12-15
-601360,HS300,2026-12-14,8.17,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,7.75,8.37,,,,,三六零,nan,,1.8.5-source-port,2026-12-03,6,READY,READY,3,2026-12-15
-601689,HS300,2026-12-14,49.6,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,44.59,45.01,,,,,拓普集团,nan,,1.8.5-source-port,2026-12-02,7,READY,READY,2,2026-12-15
-601788,HS300,2026-12-14,13.41,READY,2,2S,Bearish Zhongshu,Accumulation,Waiting,SHORT,13.41,13.69,,,,,光大证券,nan,,1.8.5-source-port,2026-11-06,21,READY,READY,2,2026-12-15
-603501,HS300,2026-12-14,73.68,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,81.68,83.38,,,,,豪威集团,nan,,1.8.5-source-port,2026-12-11,3,WATCH,READY,2,2026-12-15
-603799,HS300,2026-12-14,33.98,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,32.88,34.6,,,,,华友钴业,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-688041,HS300,2026-12-14,199.68,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,164.0,209.55,,,,,海光信息,nan,,1.8.5-source-port,2026-12-11,3,READY,READY,2,2026-12-15
-688396,HS300,2026-12-14,48.49,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,46.53,50.8,,,,,华润微,nan,,1.8.5-source-port,2026-12-07,5,READY,READY,2,2026-12-15
-688981,HS300,2026-12-14,120.75,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,124.0,125.61,,,,,中芯国际,nan,,1.8.5-source-port,2026-12-08,4,READY,READY,2,2026-12-15
-000001,HS300,2026-12-14,11.96,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,11.32,11.41,,,,,平安银行,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-000063,HS300,2026-12-14,27.11,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,27.27,28.25,,,,,中兴通讯,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000157,HS300,2026-12-14,6.17,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,5.83,6.03,,,,,中联重科,nan,,1.8.5-source-port,2026-12-02,7,WATCH,WATCH,3,2026-12-15
-000408,HS300,2026-12-14,62.12,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,60.6,63.88,,,,,藏格矿业,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000538,HS300,2026-12-14,58.44,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,53.5,54.38,,,,,云南白药,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-000568,HS300,2026-12-14,92.06,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,75.65,80.66,,,,,泸州老窖,nan,,1.8.5-source-port,2026-11-26,9,WATCH,WATCH,3,2026-12-15
-000625,HS300,2026-12-14,6.76,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,7.11,7.17,,,,,长安汽车,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-000630,HS300,2026-12-14,4.45,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,4.33,4.54,,,,,铜陵有色,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000651,HS300,2026-12-14,39.7,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,38.68,39.54,,,,,格力电器,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-000657,HS300,2026-12-14,35.66,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,35.3,42.69,,,,,中钨高新,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000708,HS300,2026-12-14,12.43,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,12.64,12.68,,,,,中信特钢,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-000858,HS300,2026-12-14,78.71,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,71.82,72.45,,,,,五粮液,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000975,HS300,2026-12-14,25.95,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,21.71,23.97,,,,,山金国际,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-000977,HS300,2026-12-14,47.01,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,51.59,51.87,,,,,浪潮信息,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-000999,HS300,2026-12-14,27.61,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,25.27,26.1,,,,,华润三九,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,3,2026-12-15
-002027,HS300,2026-12-14,5.66,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,5.12,5.36,,,,,分众传媒,nan,,1.8.5-source-port,2026-11-25,10,WATCH,WATCH,1,2026-12-15
-002049,HS300,2026-12-14,52.0,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,51.69,56.6,,,,,紫光国微,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-002074,HS300,2026-12-14,21.91,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,22.22,22.39,,,,,国轩高科,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002236,HS300,2026-12-14,14.77,WATCH,1,NONE,Bullish Zhongshu,Accumulation,Waiting,,14.06,14.47,,,,,大华股份,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-002241,HS300,2026-12-14,21.33,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,23.1,23.27,,,,,歌尔股份,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,1,2026-12-15
-002304,HS300,2026-12-14,39.9,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,34.81,36.46,,,,,洋河股份,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-002311,HS300,2026-12-14,50.95,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,43.86,44.66,,,,,海大集团,nan,,1.8.5-source-port,2026-11-19,13,WATCH,WATCH,1,2026-12-15
-002353,HS300,2026-12-14,72.91,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,69.0,79.23,,,,,杰瑞股份,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002384,HS300,2026-12-14,73.35,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,70.01,92.66,,,,,东山精密,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002422,HS300,2026-12-14,45.43,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,40.88,43.2,,,,,科伦药业,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,1,2026-12-15
-002460,HS300,2026-12-14,33.8,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,34.36,35.62,,,,,赣锋锂业,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002600,HS300,2026-12-14,10.97,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,10.45,11.15,,,,,领益智造,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002625,HS300,2026-12-14,16.99,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,16.82,19.85,,,,,光启技术,nan,,1.8.5-source-port,2026-12-02,7,WATCH,WATCH,1,2026-12-15
-002709,HS300,2026-12-14,24.25,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,25.2,26.1,,,,,天赐材料,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002736,HS300,2026-12-14,9.06,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,8.71,9.28,,,,,国信证券,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,1,2026-12-15
-002837,HS300,2026-12-14,34.72,WATCH,1,NONE,Bearish Zhongshu,Neutral,Bear Micro BOS,,35.15,40.66,,,,,英维克,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-002916,HS300,2026-12-14,222.79,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,217.2,272.86,,,,,深南电路,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-003816,HS300,2026-12-14,4.8,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,4.54,4.69,,,,,中国广核,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-300059,HS300,2026-12-14,18.2,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,18.63,18.66,,,,,东方财富,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,1,2026-12-15
-300122,HS300,2026-12-14,14.08,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,13.38,13.56,,,,,智飞生物,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-300251,HS300,2026-12-14,11.12,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,10.75,11.22,,,,,光线传媒,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-300308,HS300,2026-12-14,418.63,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,398.5,542.51,,,,,中际旭创,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-300394,HS300,2026-12-14,141.13,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,129.3,171.0,,,,,天孚通信,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-300408,HS300,2026-12-14,66.63,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,68.07,84.01,,,,,三环集团,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-300433,HS300,2026-12-14,23.02,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,25.05,25.67,,,,,蓝思科技,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-300450,HS300,2026-12-14,28.04,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,27.08,28.8,,,,,先导智能,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-300498,HS300,2026-12-14,17.4,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,14.65,14.72,,,,,温氏股份,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,1,2026-12-15
-300502,HS300,2026-12-14,183.83,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,174.8,247.37,,,,,新易盛,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-300628,HS300,2026-12-14,42.31,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,38.56,38.77,,,,,亿联网络,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-300803,HS300,2026-12-14,44.06,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,40.3,44.91,,,,,指南针,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,2,2026-12-15
-301165,HS300,2026-12-14,74.85,WATCH,1,NONE,Neutral Zhongshu,Neutral,Bear Micro BOS,,63.6,88.5,,,,,锐捷网络,nan,,1.8.5-source-port,2026-11-24,11,WATCH,WATCH,1,2026-12-15
-301269,HS300,2026-12-14,97.18,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,95.38,95.99,,,,,华大九天,nan,,1.8.5-source-port,2026-11-19,13,WATCH,WATCH,1,2026-12-15
-301308,HS300,2026-12-14,196.25,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,197.51,230.44,,,,,江波龙,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600000,HS300,2026-12-14,10.18,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,10.03,10.5,,,,,浦发银行,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600011,HS300,2026-12-14,7.6,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,7.44,7.7,,,,,华能国际,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600015,HS300,2026-12-14,6.8,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,6.51,6.67,,,,,华夏银行,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-600019,HS300,2026-12-14,6.14,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,6.01,6.14,,,,,宝钢股份,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600023,HS300,2026-12-14,5.54,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,5.13,5.47,,,,,浙能电力,nan,,1.8.5-source-port,2026-11-18,14,WATCH,WATCH,1,2026-12-15
-600025,HS300,2026-12-14,11.57,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,10.06,10.65,,,,,华能水电,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600028,HS300,2026-12-14,5.73,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,5.58,5.66,,,,,中国石化,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-600031,HS300,2026-12-14,18.69,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,18.44,19.48,,,,,三一重工,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600036,HS300,2026-12-14,42.85,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,41.73,41.83,,,,,招商银行,nan,,1.8.5-source-port,2026-11-24,11,WATCH,WATCH,1,2026-12-15
-600050,HS300,2026-12-14,4.21,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,4.31,4.34,,,,,中国联通,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600089,HS300,2026-12-14,18.57,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,18.81,18.84,,,,,特变电工,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,3,2026-12-15
-600115,HS300,2026-12-14,3.7,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,3.22,3.4,,,,,中国东航,nan,,1.8.5-source-port,2026-12-03,6,ENTRY,WATCH,3,2026-12-15
-600150,HS300,2026-12-14,36.87,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,33.38,35.34,,,,,中国船舶,nan,,1.8.5-source-port,2026-11-18,14,WATCH,WATCH,3,2026-12-15
-600183,HS300,2026-12-14,64.02,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,62.08,80.26,,,,,生益科技,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600221,HS300,2026-12-14,1.19,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,1.15,1.19,,,,,海航控股,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,1,2026-12-15
-600233,HS300,2026-12-14,19.99,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,17.69,17.94,,,,,圆通速递,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-600276,HS300,2026-12-14,48.9,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,48.23,49.6,,,,,恒瑞医药,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,1,2026-12-15
-600309,HS300,2026-12-14,70.41,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,69.1,71.48,,,,,万华化学,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-600362,HS300,2026-12-14,29.65,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,28.9,30.63,,,,,江西铜业,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600406,HS300,2026-12-14,25.2,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,23.32,24.0,,,,,国电南瑞,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-600415,HS300,2026-12-14,12.39,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,11.35,12.65,,,,,小商品城,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-600438,HS300,2026-12-14,11.95,WATCH,1,NONE,Bull Trend,Accumulation,Waiting,,11.18,11.39,,,,,通威股份,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,2,2026-12-15
-600460,HS300,2026-12-14,23.11,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,22.22,24.73,,,,,士兰微,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-600522,HS300,2026-12-14,22.64,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,21.99,24.9,,,,,中天科技,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600570,HS300,2026-12-14,23.15,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,20.9,21.04,,,,,恒生电子,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-600660,HS300,2026-12-14,57.08,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,54.86,55.88,,,,,福耀玻璃,nan,,1.8.5-source-port,2026-11-26,9,WATCH,WATCH,1,2026-12-15
-600674,HS300,2026-12-14,18.32,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,18.0,18.12,,,,,川投能源,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-600690,HS300,2026-12-14,23.67,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,20.84,21.09,,,,,海尔智家,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600741,HS300,2026-12-14,16.18,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,15.25,15.55,,,,,华域汽车,nan,,1.8.5-source-port,2026-11-18,14,WATCH,WATCH,1,2026-12-15
-600803,HS300,2026-12-14,21.43,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,20.16,21.86,,,,,新奥股份,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600809,HS300,2026-12-14,152.34,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,123.45,132.99,,,,,山西汾酒,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,1,2026-12-15
-600875,HS300,2026-12-14,20.8,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,20.11,21.03,,,,,东方电气,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-600886,HS300,2026-12-14,15.88,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,15.93,16.3,,,,,国投电力,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600919,HS300,2026-12-14,13.52,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,11.95,12.68,,,,,江苏银行,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-600926,HS300,2026-12-14,17.74,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,17.42,17.52,,,,,杭州银行,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-600930,HS300,2026-12-14,4.27,WATCH,1,NONE,Bull Trend,Accumulation,Bull Micro BOS,,3.86,3.99,,,,,华电新能,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-601006,HS300,2026-12-14,4.78,WATCH,1,NONE,Neutral Zhongshu,Neutral,Bull Micro BOS,,4.77,4.79,,,,,大秦铁路,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,1,2026-12-15
-601009,HS300,2026-12-14,13.09,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,11.37,11.96,,,,,南京银行,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,1,2026-12-15
-601012,HS300,2026-12-14,10.82,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,10.53,10.98,,,,,隆基绿能,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-601059,HS300,2026-09-14,15.56,WATCH,1,NONE,Bull Trend,Accumulation,Waiting,,16.44,16.84,,,,,信达证券,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-601100,HS300,2026-12-14,105.18,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,89.86,92.0,,,,,恒立液压,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-601127,HS300,2026-12-14,41.25,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,40.21,41.86,,,,,赛力斯,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-601166,HS300,2026-12-14,19.38,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,19.34,19.55,,,,,兴业银行,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,3,2026-12-15
-601225,HS300,2026-12-14,29.15,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,26.81,27.74,,,,,陕西煤业,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,3,2026-12-15
-601319,HS300,2026-12-14,7.23,WATCH,1,NONE,Neutral Zhongshu,Accum Watch,Waiting,,7.05,7.45,,,,,中国人保,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,1,2026-12-15
-601328,HS300,2026-12-14,8.51,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,8.51,8.6,,,,,交通银行,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-601377,HS300,2026-12-14,5.18,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,5.11,5.23,,,,,兴业证券,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-601398,HS300,2026-12-14,8.78,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,8.71,8.88,,,,,工商银行,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,2,2026-12-15
-601601,HS300,2026-12-14,33.03,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,31.4,32.25,,,,,中国太保,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,1,2026-12-15
-601618,HS300,2026-12-14,2.6,WATCH,1,NONE,Bullish Zhongshu,Accumulation,Bull Micro BOS,,2.48,2.55,,,,,中国中冶,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,3,2026-12-15
-601658,HS300,2026-12-14,5.54,WATCH,1,NONE,Bull Trend,Distrib Watch,Waiting,,5.55,5.71,,,,,邮储银行,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-601688,HS300,2026-12-14,17.05,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,16.68,17.28,,,,,华泰证券,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,1,2026-12-15
-601728,HS300,2026-12-14,6.92,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,6.81,7.27,,,,,中国电信,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-601766,HS300,2026-12-14,6.85,WATCH,1,NONE,Bullish Zhongshu,Re-Accumulation,Waiting,,6.24,6.49,,,,,中国中车,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-601816,HS300,2026-12-14,5.33,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,5.11,5.17,,,,,京沪高铁,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-601818,HS300,2026-12-14,3.25,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,3.15,3.21,,,,,光大银行,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-601825,HS300,2026-12-14,9.73,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,9.42,9.86,,,,,沪农商行,nan,,1.8.5-source-port,2026-11-17,15,WATCH,WATCH,1,2026-12-15
-601838,HS300,2026-12-14,20.88,WATCH,1,NONE,Bullish Zhongshu,Distribution,Waiting,,18.98,19.85,,,,,成都银行,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,1,2026-12-15
-601881,HS300,2026-12-14,10.98,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,10.88,11.18,,,,,中国银河,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-601898,HS300,2026-12-14,13.65,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,13.38,13.47,,,,,中煤能源,nan,,1.8.5-source-port,2026-11-25,10,WATCH,WATCH,3,2026-12-15
-601901,HS300,2026-12-14,6.76,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,6.68,6.89,,,,,方正证券,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-601916,HS300,2026-12-14,3.07,WATCH,1,NONE,Bull Trend,Re-Accumulation,Waiting,,2.94,2.96,,,,,浙商银行,nan,,1.8.5-source-port,2026-11-19,13,WATCH,WATCH,1,2026-12-15
-601919,HS300,2026-12-14,17.39,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,16.8,17.01,,,,,中远海控,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,1,2026-12-15
-601985,HS300,2026-12-14,9.67,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,9.69,9.96,,,,,中国核电,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-601995,HS300,2026-12-14,25.91,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,26.72,26.97,,,,,中金公司,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-601998,HS300,2026-12-14,9.14,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,9.13,9.15,,,,,中信银行,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-603019,HS300,2026-12-14,82.02,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,81.07,83.33,,,,,中科曙光,nan,,1.8.5-source-port,2026-11-24,11,WATCH,WATCH,3,2026-12-15
-603259,HS300,2026-12-14,147.61,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,151.62,154.41,,,,,药明康德,nan,,1.8.5-source-port,2026-12-07,5,WATCH,WATCH,2,2026-12-15
-603296,HS300,2026-12-14,66.39,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,65.65,71.19,,,,,华勤技术,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-603986,HS300,2026-12-14,217.26,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,213.02,259.43,,,,,兆易创新,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-603993,HS300,2026-12-14,12.52,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,12.13,12.85,,,,,洛阳钼业,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-605117,HS300,2026-12-14,64.0,WATCH,1,NONE,Bearish Zhongshu,Neutral,Bear Micro BOS,,79.18,80.28,,,,,德业股份,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-605499,HS300,2026-12-14,127.38,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,115.96,116.3,,,,,东鹏饮料,nan,,1.8.5-source-port,2026-11-18,14,WATCH,WATCH,3,2026-12-15
-688036,HS300,2026-12-14,57.03,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,55.3,60.48,,,,,传音控股,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,1,2026-12-15
-688047,HS300,2026-12-14,85.19,WATCH,1,NONE,Bull Trend,Neutral,Bear Micro BOS,,91.3,96.92,,,,,龙芯中科,nan,,1.8.5-source-port,2026-12-11,3,WATCH,WATCH,1,2026-12-15
-688072,HS300,2026-12-14,622.99,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,579.68,610.0,,,,,拓荆科技,nan,,1.8.5-source-port,2026-12-08,4,WATCH,WATCH,3,2026-12-15
-688082,HS300,2026-12-14,251.31,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,263.08,277.89,,,,,盛美上海,nan,,1.8.5-source-port,2026-11-30,8,WATCH,WATCH,3,2026-12-15
-688126,HS300,2026-12-14,25.68,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,21.48,21.55,,,,,沪硅产业,nan,,1.8.5-source-port,2026-12-12,2,WATCH,WATCH,1,2026-12-15
-688183,HS300,2026-12-14,72.5,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,72.86,75.99,,,,,生益电子,nan,,1.8.5-source-port,2026-11-24,11,WATCH,WATCH,3,2026-12-15
-688223,HS300,2026-12-14,3.73,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,3.56,3.79,,,,,晶科能源,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
-688256,HS300,2026-12-14,973.77,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,1010.83,1033.18,,,,,寒武纪,nan,,1.8.5-source-port,2026-11-24,11,WATCH,WATCH,2,2026-12-15
-688303,HS300,2026-12-14,17.95,WATCH,1,NONE,Bullish Zhongshu,Accum Watch,Bull Micro BOS,,16.68,18.06,,,,,大全能源,nan,,1.8.5-source-port,2026-12-03,6,WATCH,WATCH,1,2026-12-15
-688506,HS300,2026-12-14,252.0,WATCH,1,NONE,Bearish Zhongshu,Neutral,Bear Micro BOS,,253.16,265.6,,,,,百利天恒,nan,,1.8.5-source-port,2026-11-23,12,WATCH,WATCH,2,2026-12-15
-688521,HS300,2026-12-14,90.0,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,88.0,105.05,,,,,芯原股份,nan,,1.8.5-source-port,2026-12-15,1,NONE,WATCH,1,2026-12-15
+002648,HS300,2026-12-15,25.47,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,24.3,24.8,25.47,24.68,27.05,27.84,卫星化学,nan,,1.8.5-source-port,2026-12-11,4,READY,ENTRY,3,2026-12-16
+600845,HS300,2026-12-15,16.74,ENTRY,3,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,16.61,16.65,16.74,16.41,17.41,17.74,宝信软件,nan,,1.8.5-source-port,2026-12-11,4,READY,ENTRY,3,2026-12-16
+000792,HS300,2026-12-15,24.07,ENTRY,3,2B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,21.7,23.3,24.07,23.26,25.68,26.49,盐湖股份,nan,,1.8.5-source-port,2026-12-08,5,READY,ENTRY,3,2026-12-16
+002415,HS300,2026-12-15,35.81,ENTRY,3,2B,Bear Trend,Neutral,Bull Micro BOS,LONG,33.75,35.45,35.81,34.52,38.39,39.67,海康威视,nan,,1.8.5-source-port,2026-12-16,1,NONE,ENTRY,3,2026-12-16
+600406,HS300,2026-12-15,25.24,ENTRY,3,BRK,Bull Trend,Neutral,Bull Micro BOS,LONG,24.08,24.94,25.24,24.81,26.09,26.52,国电南瑞,nan,,1.8.5-source-port,2026-12-11,4,WATCH,ENTRY,3,2026-12-16
+601127,HS300,2026-12-15,45.38,ENTRY,3,BRK,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,40.21,41.86,45.38,41.49,53.15,57.04,赛力斯,nan,,1.8.5-source-port,2026-12-11,4,WATCH,ENTRY,3,2026-12-16
+300476,HS300,2026-12-15,128.54,READY,2,SPR,Bearish Zhongshu,Accumulation,Waiting,LONG,121.0,148.5,,,,,胜宏科技,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,2,2026-12-16
+000100,HS300,2026-12-15,4.83,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,4.69,4.72,,,,,TCL科技,nan,,1.8.5-source-port,2026-11-26,10,READY,READY,3,2026-12-16
+000596,HS300,2026-12-15,110.0,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,99.08,100.5,,,,,古井贡酒,nan,,1.8.5-source-port,2026-12-02,8,READY,READY,2,2026-12-16
+000776,HS300,2026-12-15,19.2,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,19.01,19.38,,,,,广发证券,nan,,1.8.5-source-port,2026-11-18,15,READY,READY,2,2026-12-16
+000895,HS300,2026-12-15,27.66,READY,2,3B,Bull Trend,Distribution,Waiting,LONG,24.83,25.13,,,,,双汇发展,nan,,1.8.5-source-port,2026-10-26,30,READY,READY,2,2026-12-16
+001965,HS300,2026-12-15,11.09,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,10.38,10.5,,,,,招商公路,nan,,1.8.5-source-port,2026-11-06,22,READY,READY,2,2026-12-16
+002001,HS300,2026-12-15,25.65,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,24.66,25.4,,,,,新和成,nan,,1.8.5-source-port,2026-12-15,2,READY,READY,2,2026-12-16
+002028,HS300,2026-12-15,98.73,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,101.22,115.0,,,,,思源电气,nan,,1.8.5-source-port,2026-12-12,3,READY,READY,2,2026-12-16
+002142,HS300,2026-12-15,35.29,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,34.21,35.08,,,,,宁波银行,nan,,1.8.5-source-port,2026-12-02,8,READY,READY,3,2026-12-16
+002230,HS300,2026-12-15,35.25,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,36.0,37.44,,,,,科大讯飞,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+002475,HS300,2026-12-15,45.8,READY,2,3S,Bear Trend,Distribution,Waiting,SHORT,45.6,50.7,,,,,立讯精密,nan,,1.8.5-source-port,2026-12-02,8,READY,READY,2,2026-12-16
+002493,HS300,2026-12-15,10.9,READY,2,3S,Bear Trend,Neutral,Bull Micro BOS,SHORT,10.99,11.05,,,,,荣盛石化,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+002602,HS300,2026-12-15,11.06,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,10.77,10.93,,,,,世纪华通,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+002714,HS300,2026-12-15,43.9,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,42.01,42.96,,,,,牧原股份,nan,,1.8.5-source-port,2026-11-10,20,READY,READY,3,2026-12-16
+002938,HS300,2026-12-15,44.19,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,45.51,54.55,,,,,鹏鼎控股,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+300015,HS300,2026-12-15,9.18,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,8.55,9.18,,,,,爱尔眼科,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,3,2026-12-16
+300274,HS300,2026-12-15,67.46,READY,2,3S,Bear Trend,Distribution,Waiting,SHORT,69.41,79.89,,,,,阳光电源,nan,,1.8.5-source-port,2026-11-23,13,READY,READY,2,2026-12-16
+300413,HS300,2026-12-15,24.08,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,25.36,27.12,,,,,芒果超媒,nan,,1.8.5-source-port,2026-11-10,20,READY,READY,2,2026-12-16
+300418,HS300,2026-12-15,33.65,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,37.12,37.62,,,,,昆仑万维,nan,,1.8.5-source-port,2026-12-02,8,READY,READY,2,2026-12-16
+300442,HS300,2026-12-15,47.25,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,49.33,50.53,,,,,润泽科技,nan,,1.8.5-source-port,2026-11-16,17,READY,READY,2,2026-12-16
+300661,HS300,2026-12-15,67.73,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,72.93,85.89,,,,,圣邦股份,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+300760,HS300,2026-12-15,185.76,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,176.52,183.46,,,,,迈瑞医疗,nan,,1.8.5-source-port,2026-11-16,17,READY,READY,3,2026-12-16
+300866,HS300,2026-12-15,125.39,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,113.32,115.0,,,,,安克创新,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,3,2026-12-16
+300896,HS300,2026-12-15,88.57,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,87.2,88.12,,,,,爱美客,nan,,1.8.5-source-port,2026-12-12,3,ENTRY,READY,3,2026-12-16
+600018,HS300,2026-12-15,5.99,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,5.78,5.85,,,,,上港集团,nan,,1.8.5-source-port,2026-11-11,19,READY,READY,2,2026-12-16
+600066,HS300,2026-12-15,32.37,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,30.65,30.8,,,,,宇通客车,nan,,1.8.5-source-port,2026-12-03,7,READY,READY,2,2026-12-16
+600426,HS300,2026-12-15,18.5,READY,2,3B,Bullish Zhongshu,Accumulation,Waiting,LONG,17.9,18.62,,,,,华鲁恒升,nan,,1.8.5-source-port,2026-12-15,2,READY,READY,2,2026-12-16
+600436,HS300,2026-12-15,142.86,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,128.36,129.49,,,,,片仔癀,nan,,1.8.5-source-port,2026-11-17,16,READY,READY,3,2026-12-16
+600519,HS300,2026-12-15,1525.0,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,1452.99,1480.6,,,,,贵州茅台,nan,,1.8.5-source-port,2026-11-16,17,READY,READY,2,2026-12-16
+600887,HS300,2026-12-15,34.86,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,32.45,33.78,,,,,伊利股份,nan,,1.8.5-source-port,2026-11-24,12,READY,READY,2,2026-12-16
+600938,HS300,2026-12-15,29.4,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,31.1,31.37,,,,,中国海油,nan,,1.8.5-source-port,2026-10-12,39,READY,READY,2,2026-12-16
+600941,HS300,2026-12-15,105.34,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,101.35,103.0,,,,,中国移动,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+601021,HS300,2026-12-15,46.81,READY,2,3B,Bull Trend,Distrib Watch,Bull Micro BOS,LONG,42.57,45.05,,,,,春秋航空,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,3,2026-12-16
+601058,HS300,2026-12-15,13.07,READY,2,3B,Bull Trend,Distribution,Waiting,LONG,11.87,12.85,,,,,赛轮轮胎,nan,,1.8.5-source-port,2026-11-30,9,ENTRY,READY,3,2026-12-16
+601066,HS300,2026-12-15,21.31,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,21.53,22.35,,,,,中信建投,nan,,1.8.5-source-port,2026-12-12,3,READY,READY,2,2026-12-16
+601186,HS300,2026-12-15,6.11,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,5.81,5.92,,,,,中国铁建,nan,,1.8.5-source-port,2026-12-15,2,ENTRY,READY,3,2026-12-16
+601238,HS300,2026-12-15,4.41,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,4.3,4.5,,,,,广汽集团,nan,,1.8.5-source-port,2026-11-30,9,READY,READY,2,2026-12-16
+601318,HS300,2026-12-15,53.4,READY,2,3S,Bull Trend,Distribution,Bear Micro BOS,SHORT,53.67,54.79,,,,,中国平安,nan,,1.8.5-source-port,2026-11-05,23,READY,READY,3,2026-12-16
+601328,HS300,2026-12-15,8.39,READY,2,3S,Bull Trend,Neutral,Waiting,SHORT,8.51,8.6,,,,,交通银行,nan,,1.8.5-source-port,2026-12-12,3,WATCH,READY,2,2026-12-16
+601628,HS300,2026-12-15,34.5,READY,2,3S,Bull Trend,Neutral,Bear Micro BOS,SHORT,35.35,35.58,,,,,中国人寿,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+601698,HS300,2026-12-15,20.19,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,20.7,21.51,,,,,中国卫通,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+601727,HS300,2026-12-15,6.17,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,5.93,6.22,,,,,上海电气,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,3,2026-12-16
+601857,HS300,2026-12-15,12.09,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,12.19,12.66,,,,,中国石油,nan,,1.8.5-source-port,2026-12-03,7,READY,READY,2,2026-12-16
+601877,HS300,2026-12-15,23.25,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,22.18,23.25,,,,,正泰电器,nan,,1.8.5-source-port,2026-12-15,2,ENTRY,READY,3,2026-12-16
+601888,HS300,2026-12-15,53.37,READY,2,3B,Bear Trend,Neutral,Waiting,LONG,50.48,51.8,,,,,中国中免,nan,,1.8.5-source-port,2026-10-27,29,READY,READY,3,2026-12-16
+601988,HS300,2026-12-15,6.83,READY,2,3S,Bull Trend,Neutral,Bear Micro BOS,SHORT,6.96,7.13,,,,,中国银行,nan,,1.8.5-source-port,2026-11-24,12,READY,READY,2,2026-12-16
+603288,HS300,2026-12-15,36.68,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,34.91,36.52,,,,,海天味业,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,3,2026-12-16
+603369,HS300,2026-12-15,33.0,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,31.8,33.18,,,,,今世缘,nan,,1.8.5-source-port,2026-11-26,10,READY,READY,2,2026-12-16
+603893,HS300,2026-12-15,221.83,READY,2,3S,Bull Trend,Distrib Watch,Waiting,SHORT,218.1,237.37,,,,,瑞芯微,nan,,1.8.5-source-port,2026-11-24,12,READY,READY,2,2026-12-16
+688009,HS300,2026-12-15,5.2,READY,2,3B,Bullish Zhongshu,Neutral,Waiting,LONG,5.04,5.18,,,,,中国通号,nan,,1.8.5-source-port,2026-11-19,14,ENTRY,READY,3,2026-12-16
+688012,HS300,2026-12-15,272.8,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,236.32,266.33,,,,,中微公司,nan,,1.8.5-source-port,2026-11-24,12,READY,READY,3,2026-12-16
+000166,HS300,2026-12-15,4.29,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,4.31,4.4,,,,,申万宏源,nan,,1.8.5-source-port,2026-11-26,10,READY,READY,2,2026-12-16
+000725,HS300,2026-12-15,4.37,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,4.26,4.42,,,,,京东方A,nan,,1.8.5-source-port,2026-11-30,9,READY,READY,3,2026-12-16
+000938,HS300,2026-12-15,24.85,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,22.77,26.44,,,,,紫光股份,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+000975,HS300,2026-12-15,26.04,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,21.71,23.97,,,,,山金国际,nan,,1.8.5-source-port,2026-12-11,4,WATCH,READY,2,2026-12-16
+000988,HS300,2026-12-15,69.55,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,67.04,72.14,,,,,华工科技,nan,,1.8.5-source-port,2026-12-03,7,READY,READY,2,2026-12-16
+001391,HS300,2026-12-15,3.73,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,3.74,3.75,,,,,国货航,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+002050,HS300,2026-12-15,34.24,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,32.41,34.25,,,,,三花智控,nan,,1.8.5-source-port,2026-11-04,24,READY,READY,3,2026-12-16
+002236,HS300,2026-12-15,14.74,READY,2,2B,Bullish Zhongshu,Accumulation,Waiting,LONG,14.06,14.47,,,,,大华股份,nan,,1.8.5-source-port,2026-12-11,4,WATCH,READY,2,2026-12-16
+002352,HS300,2026-12-15,33.71,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,32.5,33.18,,,,,顺丰控股,nan,,1.8.5-source-port,2026-11-09,21,READY,READY,2,2026-12-16
+002371,HS300,2026-12-15,557.7,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,564.5,570.0,,,,,北方华创,nan,,1.8.5-source-port,2026-11-30,9,READY,READY,2,2026-12-16
+002463,HS300,2026-12-15,77.83,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,76.94,95.91,,,,,沪电股份,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,2,2026-12-16
+002920,HS300,2026-12-15,78.32,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,80.18,81.23,,,,,德赛西威,nan,,1.8.5-source-port,2026-11-25,11,READY,READY,2,2026-12-16
+300014,HS300,2026-12-15,40.92,READY,2,2S,Bearish Zhongshu,Neutral,Waiting,SHORT,46.78,52.19,,,,,亿纬锂能,nan,,1.8.5-source-port,2026-11-05,23,READY,READY,3,2026-12-16
+300033,HS300,2026-12-15,197.99,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,195.0,203.91,,,,,同花顺,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+300832,HS300,2026-12-15,61.36,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,56.68,61.78,,,,,新产业,nan,,1.8.5-source-port,2026-11-12,18,READY,READY,3,2026-12-16
+301236,HS300,2026-12-15,35.42,READY,2,2B,Bearish Zhongshu,Neutral,Bear Micro BOS,LONG,36.4,36.69,,,,,软通动力,nan,,1.8.5-source-port,2026-11-30,9,READY,READY,3,2026-12-16
+302132,HS300,2026-12-15,51.24,READY,2,2S,Bear Trend,Distribution,Waiting,SHORT,61.38,61.5,,,,,中航成飞,nan,,1.8.5-source-port,2026-10-27,29,READY,READY,3,2026-12-16
+600016,HS300,2026-12-15,3.46,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,3.42,3.45,,,,,民生银行,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,2,2026-12-16
+600029,HS300,2026-12-15,5.15,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,4.98,5.0,,,,,南方航空,nan,,1.8.5-source-port,2026-11-06,22,READY,READY,2,2026-12-16
+600030,HS300,2026-12-15,25.21,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,25.3,25.47,,,,,中信证券,nan,,1.8.5-source-port,2026-11-30,9,READY,READY,2,2026-12-16
+600118,HS300,2026-12-15,48.91,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,48.1,52.79,,,,,中国卫星,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+600176,HS300,2026-12-15,28.48,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,27.71,31.48,,,,,中国巨石,nan,,1.8.5-source-port,2026-12-03,7,READY,READY,2,2026-12-16
+600219,HS300,2026-12-15,4.25,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,4.21,4.22,,,,,南山铝业,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+600372,HS300,2026-12-15,10.47,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,10.9,10.91,,,,,中航机载,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+600489,HS300,2026-12-15,18.91,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,18.13,18.49,,,,,中金黄金,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+600547,HS300,2026-12-15,24.71,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,22.89,24.83,,,,,山东黄金,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+600584,HS300,2026-12-15,55.78,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,47.8,57.89,,,,,长电科技,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+600760,HS300,2026-12-15,42.27,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,46.47,46.74,,,,,中航沈飞,nan,,1.8.5-source-port,2026-11-05,23,READY,READY,2,2026-12-16
+600795,HS300,2026-12-15,5.39,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,5.3,5.35,,,,,国电电力,nan,,1.8.5-source-port,2026-11-19,14,READY,READY,2,2026-12-16
+600900,HS300,2026-12-15,30.62,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,29.98,30.1,,,,,长江电力,nan,,1.8.5-source-port,2026-11-05,23,READY,READY,2,2026-12-16
+601117,HS300,2026-12-15,7.23,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,7.1,7.11,,,,,中国化学,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+601138,HS300,2026-12-15,37.02,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,37.41,46.49,,,,,工业富联,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,2,2026-12-16
+601169,HS300,2026-12-15,6.13,READY,2,2S,Neutral Zhongshu,Neutral,Bear Micro BOS,SHORT,6.04,6.28,,,,,北京银行,nan,,1.8.5-source-port,2026-11-23,13,READY,READY,2,2026-12-16
+601288,HS300,2026-12-15,7.32,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,7.51,7.64,,,,,农业银行,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+601360,HS300,2026-12-15,8.04,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,7.75,8.37,,,,,三六零,nan,,1.8.5-source-port,2026-12-03,7,READY,READY,3,2026-12-16
+601398,HS300,2026-12-15,8.69,READY,2,2S,Bull Trend,Neutral,Bear Micro BOS,SHORT,8.71,8.88,,,,,工商银行,nan,,1.8.5-source-port,2026-11-23,13,WATCH,READY,2,2026-12-16
+601600,HS300,2026-12-15,7.82,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,8.34,8.7,,,,,中国铝业,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+601689,HS300,2026-12-15,50.29,READY,2,2S,Bull Trend,Neutral,Bull Micro BOS,SHORT,44.59,45.01,,,,,拓普集团,nan,,1.8.5-source-port,2026-12-02,8,READY,READY,2,2026-12-16
+601788,HS300,2026-12-15,13.41,READY,2,2S,Bearish Zhongshu,Accumulation,Waiting,SHORT,13.41,13.69,,,,,光大证券,nan,,1.8.5-source-port,2026-11-06,22,READY,READY,2,2026-12-16
+601899,HS300,2026-12-15,24.63,READY,2,2B,Bear Trend,Neutral,Waiting,LONG,25.9,28.91,,,,,紫金矿业,nan,,1.8.5-source-port,2026-12-16,1,NONE,READY,2,2026-12-16
+601939,HS300,2026-12-15,11.5,READY,2,2S,Bearish Zhongshu,Neutral,Bear Micro BOS,SHORT,11.88,12.06,,,,,建设银行,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+603501,HS300,2026-12-15,73.34,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,81.68,83.38,,,,,豪威集团,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+603799,HS300,2026-12-15,33.84,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,32.88,34.6,,,,,华友钴业,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+688041,HS300,2026-12-15,195.54,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,164.0,209.55,,,,,海光信息,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+688111,HS300,2026-12-15,209.56,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,220.0,226.18,,,,,金山办公,nan,,1.8.5-source-port,2026-12-11,4,READY,READY,2,2026-12-16
+688271,HS300,2026-12-15,118.5,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,110.24,117.63,,,,,联影医疗,nan,,1.8.5-source-port,2026-11-12,18,ENTRY,READY,3,2026-12-16
+688396,HS300,2026-12-15,48.36,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,47.52,50.8,,,,,华润微,nan,,1.8.5-source-port,2026-12-07,6,READY,READY,2,2026-12-16
+688981,HS300,2026-12-15,121.16,READY,2,2S,Bull Trend,Neutral,Waiting,SHORT,124.0,125.61,,,,,中芯国际,nan,,1.8.5-source-port,2026-12-08,5,READY,READY,2,2026-12-16
+000001,HS300,2026-12-15,11.91,WATCH,1,NONE,Bull Trend,Neutral,Bear Micro BOS,,11.32,11.41,,,,,平安银行,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+000063,HS300,2026-12-15,27.23,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,27.27,28.25,,,,,中兴通讯,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+000157,HS300,2026-12-15,6.12,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,5.83,6.03,,,,,中联重科,nan,,1.8.5-source-port,2026-12-02,8,WATCH,WATCH,3,2026-12-16
+000333,HS300,2026-12-15,94.68,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,83.85,86.73,,,,,美的集团,nan,,1.8.5-source-port,2026-11-24,12,READY,WATCH,2,2026-12-16
+000408,HS300,2026-12-15,61.34,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,60.6,63.88,,,,,藏格矿业,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+000538,HS300,2026-12-15,58.6,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,53.5,54.38,,,,,云南白药,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+000568,HS300,2026-12-15,90.29,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,75.65,80.66,,,,,泸州老窖,nan,,1.8.5-source-port,2026-11-26,10,WATCH,WATCH,3,2026-12-16
+000630,HS300,2026-12-15,4.45,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,4.33,4.54,,,,,铜陵有色,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+000651,HS300,2026-12-15,40.1,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,38.68,39.54,,,,,格力电器,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+000657,HS300,2026-12-15,35.88,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,35.3,42.69,,,,,中钨高新,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+000708,HS300,2026-12-15,12.6,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,12.64,12.68,,,,,中信特钢,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+000858,HS300,2026-12-15,77.91,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,71.82,72.45,,,,,五粮液,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+000977,HS300,2026-12-15,46.82,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,51.59,51.87,,,,,浪潮信息,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002027,HS300,2026-12-15,5.67,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,5.12,5.36,,,,,分众传媒,nan,,1.8.5-source-port,2026-11-25,11,WATCH,WATCH,1,2026-12-16
+002049,HS300,2026-12-15,51.69,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,51.69,56.6,,,,,紫光国微,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+002074,HS300,2026-12-15,22.1,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,22.22,22.39,,,,,国轩高科,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002179,HS300,2026-12-15,35.06,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,34.79,34.88,,,,,中航光电,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+002241,HS300,2026-12-15,21.75,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,23.1,23.27,,,,,歌尔股份,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,1,2026-12-16
+002304,HS300,2026-12-15,39.95,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,34.81,36.46,,,,,洋河股份,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+002311,HS300,2026-12-15,50.78,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,43.86,44.66,,,,,海大集团,nan,,1.8.5-source-port,2026-11-19,14,WATCH,WATCH,1,2026-12-16
+002353,HS300,2026-12-15,74.68,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,69.0,79.23,,,,,杰瑞股份,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002384,HS300,2026-12-15,74.11,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,70.01,92.66,,,,,东山精密,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002422,HS300,2026-12-15,43.96,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,40.88,43.2,,,,,科伦药业,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,1,2026-12-16
+002460,HS300,2026-12-15,33.66,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,34.36,35.62,,,,,赣锋锂业,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002600,HS300,2026-12-15,11.03,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,10.45,11.15,,,,,领益智造,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002625,HS300,2026-12-15,16.98,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,16.82,19.85,,,,,光启技术,nan,,1.8.5-source-port,2026-12-02,8,WATCH,WATCH,1,2026-12-16
+002709,HS300,2026-12-15,24.37,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,25.2,26.1,,,,,天赐材料,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002736,HS300,2026-12-15,8.98,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,8.71,9.16,,,,,国信证券,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,1,2026-12-16
+002837,HS300,2026-12-15,34.68,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,35.15,40.66,,,,,英维克,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+002916,HS300,2026-12-15,221.27,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,217.2,272.86,,,,,深南电路,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+003816,HS300,2026-12-15,4.89,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,4.54,4.69,,,,,中国广核,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+300059,HS300,2026-12-15,18.18,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,18.63,18.66,,,,,东方财富,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,1,2026-12-16
+300122,HS300,2026-12-15,14.34,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,13.54,13.56,,,,,智飞生物,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+300124,HS300,2026-12-15,56.62,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,51.67,52.83,,,,,汇川技术,nan,,1.8.5-source-port,2026-11-19,14,READY,WATCH,2,2026-12-16
+300251,HS300,2026-12-15,11.08,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,10.75,11.22,,,,,光线传媒,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+300308,HS300,2026-12-15,418.18,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,398.5,542.51,,,,,中际旭创,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+300394,HS300,2026-12-15,143.81,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,129.3,171.0,,,,,天孚通信,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+300408,HS300,2026-12-15,66.79,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,68.07,84.01,,,,,三环集团,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+300433,HS300,2026-12-15,23.05,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,25.05,25.67,,,,,蓝思科技,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+300450,HS300,2026-12-15,28.79,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,27.08,28.8,,,,,先导智能,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+300502,HS300,2026-12-15,189.0,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,174.8,247.37,,,,,新易盛,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+300628,HS300,2026-12-15,43.41,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,38.56,38.77,,,,,亿联网络,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+300803,HS300,2026-12-15,44.2,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,40.3,44.91,,,,,指南针,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,2,2026-12-16
+300999,HS300,2026-12-15,25.26,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,23.97,25.24,,,,,金龙鱼,nan,,1.8.5-source-port,2026-11-18,15,ENTRY,WATCH,3,2026-12-16
+301165,HS300,2026-12-15,75.17,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,63.6,88.5,,,,,锐捷网络,nan,,1.8.5-source-port,2026-11-24,12,WATCH,WATCH,1,2026-12-16
+301269,HS300,2026-12-15,97.74,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,95.38,95.99,,,,,华大九天,nan,,1.8.5-source-port,2026-11-19,14,WATCH,WATCH,1,2026-12-16
+301308,HS300,2026-12-15,196.92,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,197.51,230.44,,,,,江波龙,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600000,HS300,2026-12-15,10.32,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,10.03,10.5,,,,,浦发银行,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600009,HS300,2026-12-15,25.24,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,23.88,24.91,,,,,上海机场,nan,,1.8.5-source-port,2026-12-12,3,ENTRY,WATCH,3,2026-12-16
+600011,HS300,2026-12-15,7.6,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,7.44,7.7,,,,,华能国际,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600015,HS300,2026-12-15,6.8,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,6.51,6.67,,,,,华夏银行,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+600019,HS300,2026-12-15,6.14,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,6.01,6.14,,,,,宝钢股份,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600023,HS300,2026-12-15,5.47,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,5.13,5.47,,,,,浙能电力,nan,,1.8.5-source-port,2026-11-18,15,WATCH,WATCH,1,2026-12-16
+600025,HS300,2026-12-15,11.75,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,10.06,10.65,,,,,华能水电,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600028,HS300,2026-12-15,5.68,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,5.58,5.66,,,,,中国石化,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+600031,HS300,2026-12-15,17.93,WATCH,1,NONE,Bearish Zhongshu,Neutral,Bear Micro BOS,,18.44,19.48,,,,,三一重工,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600036,HS300,2026-12-15,42.3,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,41.73,41.83,,,,,招商银行,nan,,1.8.5-source-port,2026-11-24,12,WATCH,WATCH,1,2026-12-16
+600085,HS300,2026-12-15,25.66,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,24.33,24.43,,,,,同仁堂,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+600115,HS300,2026-12-15,3.67,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,3.22,3.4,,,,,中国东航,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,3,2026-12-16
+600150,HS300,2026-12-15,36.14,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,33.38,35.34,,,,,中国船舶,nan,,1.8.5-source-port,2026-11-18,15,WATCH,WATCH,3,2026-12-16
+600183,HS300,2026-12-15,63.82,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,62.08,80.26,,,,,生益科技,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600221,HS300,2026-12-15,1.19,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,1.15,1.19,,,,,海航控股,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,1,2026-12-16
+600233,HS300,2026-12-15,19.77,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,17.69,17.94,,,,,圆通速递,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+600309,HS300,2026-12-15,70.18,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,69.1,71.2,,,,,万华化学,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+600362,HS300,2026-12-15,29.52,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,28.9,30.63,,,,,江西铜业,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600415,HS300,2026-12-15,12.37,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,11.35,12.65,,,,,小商品城,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+600438,HS300,2026-12-15,11.7,WATCH,1,NONE,Bullish Zhongshu,Accumulation,Waiting,,11.18,11.39,,,,,通威股份,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,2,2026-12-16
+600460,HS300,2026-12-15,23.39,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,22.22,24.73,,,,,士兰微,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+600522,HS300,2026-12-15,22.67,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,21.99,24.9,,,,,中天科技,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600570,HS300,2026-12-15,22.73,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,20.9,21.04,,,,,恒生电子,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+600588,HS300,2026-12-15,8.26,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,8.83,8.95,,,,,用友网络,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+600600,HS300,2026-12-15,59.12,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,50.43,51.74,,,,,青岛啤酒,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+600660,HS300,2026-12-15,57.33,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,54.86,55.88,,,,,福耀玻璃,nan,,1.8.5-source-port,2026-11-26,10,WATCH,WATCH,1,2026-12-16
+600674,HS300,2026-12-15,18.64,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,18.0,18.12,,,,,川投能源,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+600690,HS300,2026-12-15,23.73,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,20.84,21.09,,,,,海尔智家,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600741,HS300,2026-12-15,16.52,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,15.25,15.55,,,,,华域汽车,nan,,1.8.5-source-port,2026-11-18,15,WATCH,WATCH,1,2026-12-16
+600803,HS300,2026-12-15,21.42,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,20.16,21.86,,,,,新奥股份,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600809,HS300,2026-12-15,150.48,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,123.45,132.99,,,,,山西汾酒,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,1,2026-12-16
+600875,HS300,2026-12-15,20.67,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,20.11,21.03,,,,,东方电气,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+600886,HS300,2026-12-15,16.01,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,15.93,16.3,,,,,国投电力,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600919,HS300,2026-12-15,13.5,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,11.95,12.68,,,,,江苏银行,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+600926,HS300,2026-12-15,17.72,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,17.42,17.52,,,,,杭州银行,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+600930,HS300,2026-12-15,4.16,WATCH,1,NONE,Bull Trend,Accumulation,Waiting,,3.86,3.99,,,,,华电新能,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+601006,HS300,2026-12-15,4.77,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,4.77,4.79,,,,,大秦铁路,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,1,2026-12-16
+601009,HS300,2026-12-15,13.01,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,11.37,11.96,,,,,南京银行,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,1,2026-12-16
+601012,HS300,2026-12-15,10.63,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,10.53,10.98,,,,,隆基绿能,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+601018,HS300,2026-12-15,3.69,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,3.55,3.68,,,,,宁波港,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+601059,HS300,2026-09-14,15.56,WATCH,1,NONE,Bull Trend,Accumulation,Waiting,,16.44,16.84,,,,,信达证券,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+601088,HS300,2026-12-15,49.91,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,48.86,52.05,,,,,中国神华,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+601100,HS300,2026-12-15,107.22,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,89.86,92.0,,,,,恒立液压,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+601111,HS300,2026-12-15,6.35,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,5.92,5.95,,,,,中国国航,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+601225,HS300,2026-12-15,28.65,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,26.81,27.74,,,,,陕西煤业,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,3,2026-12-16
+601229,HS300,2026-12-15,8.46,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,8.22,8.59,,,,,上海银行,nan,,1.8.5-source-port,2026-11-30,9,READY,WATCH,2,2026-12-16
+601336,HS300,2026-12-15,51.73,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,50.93,52.39,,,,,新华保险,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+601377,HS300,2026-12-15,5.17,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,5.11,5.23,,,,,兴业证券,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+601601,HS300,2026-12-15,31.3,WATCH,1,NONE,Bull Trend,Neutral,Bear Micro BOS,,31.4,32.25,,,,,中国太保,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,1,2026-12-16
+601618,HS300,2026-12-15,2.56,WATCH,1,NONE,Bullish Zhongshu,Accumulation,Waiting,,2.48,2.55,,,,,中国中冶,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,3,2026-12-16
+601658,HS300,2026-12-15,5.53,WATCH,1,NONE,Bull Trend,Distrib Watch,Waiting,,5.55,5.71,,,,,邮储银行,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+601668,HS300,2026-12-15,4.82,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,4.52,4.68,,,,,中国建筑,nan,,1.8.5-source-port,2026-12-11,4,ENTRY,WATCH,3,2026-12-16
+601728,HS300,2026-12-15,6.92,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,6.81,7.27,,,,,中国电信,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+601766,HS300,2026-12-15,6.9,WATCH,1,NONE,Bullish Zhongshu,Re-Accumulation,Waiting,,6.24,6.49,,,,,中国中车,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+601800,HS300,2026-12-15,6.47,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,6.0,6.03,,,,,中国交建,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+601816,HS300,2026-12-15,5.41,WATCH,1,NONE,Bull Trend,Neutral,Bull Micro BOS,,5.11,5.17,,,,,京沪高铁,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+601818,HS300,2026-12-15,3.23,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,3.15,3.21,,,,,光大银行,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+601838,HS300,2026-12-15,20.79,WATCH,1,NONE,Bullish Zhongshu,Distribution,Waiting,,18.98,19.85,,,,,成都银行,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,1,2026-12-16
+601881,HS300,2026-12-15,11.02,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,10.88,11.18,,,,,中国银河,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+601898,HS300,2026-12-15,13.87,WATCH,1,NONE,Bullish Zhongshu,Neutral,Bull Micro BOS,,13.38,13.47,,,,,中煤能源,nan,,1.8.5-source-port,2026-11-25,11,WATCH,WATCH,3,2026-12-16
+601901,HS300,2026-12-15,6.7,WATCH,1,NONE,Neutral Zhongshu,Neutral,Waiting,,6.68,6.89,,,,,方正证券,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+601916,HS300,2026-12-15,3.04,WATCH,1,NONE,Bull Trend,Re-Accumulation,Waiting,,2.94,2.96,,,,,浙商银行,nan,,1.8.5-source-port,2026-11-19,14,WATCH,WATCH,1,2026-12-16
+601919,HS300,2026-12-15,17.43,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,16.8,17.01,,,,,中远海控,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,1,2026-12-16
+601985,HS300,2026-12-15,9.89,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,9.69,9.96,,,,,中国核电,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+601995,HS300,2026-12-15,25.79,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,26.72,26.97,,,,,中金公司,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+601998,HS300,2026-12-15,9.13,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,9.13,9.15,,,,,中信银行,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+603019,HS300,2026-12-15,81.46,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,81.07,83.33,,,,,中科曙光,nan,,1.8.5-source-port,2026-11-24,12,WATCH,WATCH,3,2026-12-16
+603259,HS300,2026-12-15,146.35,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,151.62,154.41,,,,,药明康德,nan,,1.8.5-source-port,2026-12-07,6,WATCH,WATCH,2,2026-12-16
+603296,HS300,2026-12-15,67.04,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,65.65,71.19,,,,,华勤技术,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+603986,HS300,2026-12-15,221.32,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,213.02,259.43,,,,,兆易创新,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+603993,HS300,2026-12-15,12.35,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,12.13,12.85,,,,,洛阳钼业,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+605117,HS300,2026-12-15,64.65,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,79.18,80.28,,,,,德业股份,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+605499,HS300,2026-12-15,123.5,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,115.96,116.3,,,,,东鹏饮料,nan,,1.8.5-source-port,2026-11-18,15,WATCH,WATCH,3,2026-12-16
+688008,HS300,2026-12-15,140.3,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,157.72,158.0,,,,,澜起科技,nan,,1.8.5-source-port,2026-12-16,1,NONE,WATCH,1,2026-12-16
+688036,HS300,2026-12-15,57.58,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,55.3,60.48,,,,,传音控股,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,1,2026-12-16
+688047,HS300,2026-12-15,85.25,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,91.3,96.92,,,,,龙芯中科,nan,,1.8.5-source-port,2026-12-11,4,WATCH,WATCH,1,2026-12-16
+688072,HS300,2026-12-15,650.05,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,579.68,610.0,,,,,拓荆科技,nan,,1.8.5-source-port,2026-12-08,5,WATCH,WATCH,3,2026-12-16
+688082,HS300,2026-12-15,259.57,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,263.08,277.89,,,,,盛美上海,nan,,1.8.5-source-port,2026-11-30,9,WATCH,WATCH,3,2026-12-16
+688126,HS300,2026-12-15,25.03,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,21.48,21.55,,,,,沪硅产业,nan,,1.8.5-source-port,2026-12-12,3,WATCH,WATCH,1,2026-12-16
+688183,HS300,2026-12-15,72.5,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,72.86,75.99,,,,,生益电子,nan,,1.8.5-source-port,2026-11-24,12,WATCH,WATCH,3,2026-12-16
+688223,HS300,2026-12-15,3.75,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,3.56,3.79,,,,,晶科能源,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
+688256,HS300,2026-12-15,986.0,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,1010.83,1033.18,,,,,寒武纪,nan,,1.8.5-source-port,2026-11-24,12,WATCH,WATCH,2,2026-12-16
+688303,HS300,2026-12-15,17.76,WATCH,1,NONE,Bullish Zhongshu,Accum Watch,Waiting,,16.68,18.06,,,,,大全能源,nan,,1.8.5-source-port,2026-12-03,7,WATCH,WATCH,1,2026-12-16
+688506,HS300,2026-12-15,243.33,WATCH,1,NONE,Bearish Zhongshu,Neutral,Bear Micro BOS,,253.16,265.6,,,,,百利天恒,nan,,1.8.5-source-port,2026-11-23,13,WATCH,WATCH,2,2026-12-16
+688521,HS300,2026-12-15,91.07,WATCH,1,NONE,Bearish Zhongshu,Neutral,Waiting,,88.0,105.05,,,,,芯原股份,nan,,1.8.5-source-port,2026-12-15,2,WATCH,WATCH,1,2026-12-16
