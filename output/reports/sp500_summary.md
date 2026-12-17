@@ -1,34 +1,40 @@
 CWP Daily Scan | SP500
-2026-12-16
+2026-12-17
 
-ENTRY: 34 | READY: 143 | WATCH: 320
+ENTRY: 23 | READY: 157 | WATCH: 317
 
 NEW ENTRY
-ADSK  3S  Bear Trend
-AVY  3S  Bearish Zhongshu
-BLK  3S  Bearish Zhongshu
-CRH  3S  Bearish Zhongshu
-DHI  3S  Bearish Zhongshu
-FERG  3S  Bearish Zhongshu
-HD  3S  Bearish Zhongshu
-LRCX  3S  Bear Trend
-PKG  3S  Bearish Zhongshu
-SWK  3S  Bear Trend
-CBRE  2S  Bull Trend
-FANG  2S  Bull Trend
-JBHT  2S  Bull Trend
-KO  2S  Bearish Zhongshu
-MCO  2S  Bear Trend
-… and 13 more
+ACN  2S  Bear Trend
+FFIV  2B  Bullish Zhongshu
+GEV  2B  Bull Trend
+NRG  2B  Bull Trend
+STX  2B  Bull Trend
+TDY  2S  Bull Trend
+WDC  2B  Bull Trend
+AMT  BRK  Bullish Zhongshu
+CCI  BRK  Bullish Zhongshu
+CVS  BRK_SHORT  Bearish Zhongshu
+DVA  BRK_SHORT  Bearish Zhongshu
+EL  BRK_SHORT  Bull Trend
+FAST  BRK_SHORT  Bearish Zhongshu
+GE  BRK_SHORT  Bearish Zhongshu
+HST  BRK_SHORT  Bull Trend
+… and 8 more
 
 NEW READY
-GPC  3S  Bearish Zhongshu
-HON  3S  Bull Trend
-LOW  3S  Bull Trend
-NSC  3S  Bearish Zhongshu
-PCG  3B  Bull Trend
-SJM  3S  Bull Trend
-VRSN  3B  Bull Trend
-XYL  3S  Bearish Zhongshu
-HUBB  2B  Bull Trend
-NDSN  2B  Bull Trend
+AMGN  3S  Bull Trend
+AOS  3S  Bull Trend
+APTV  3S  Bearish Zhongshu
+AVGO  3B  Bear Trend
+BRO  3S  Bull Trend
+CL  3S  Bearish Zhongshu
+CSGP  3S  Bull Trend
+CTVA  3S  Bear Trend
+DD  3S  Bull Trend
+DOV  3S  Bearish Zhongshu
+DRI  3S  Bull Trend
+EXR  3S  Bearish Zhongshu
+HLT  3S  Bearish Zhongshu
+ITW  3S  Bearish Zhongshu
+KHC  3S  Bull Trend
+… and 26 more
