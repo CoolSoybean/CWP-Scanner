@@ -27,7 +27,7 @@ ADBE,SP500,2026-12-16,201.27999877929688,READY,2,3S,Bear Trend,Neutral,Waiting,S
 ADI,SP500,2026-12-16,339.239990234375,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,354.72,365.11,,,,,Analog Devices,Information Technology,,1.8.5-source-port
 AEE,SP500,2026-12-16,104.81999969482422,READY,2,3S,Bearish Zhongshu,Neutral,Bear Micro BOS,SHORT,111.81,114.33,,,,,Ameren,Utilities,,1.8.5-source-port
 ALL,SP500,2026-12-16,244.8800048828125,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,261.36,266.45,,,,,Allstate,Financials,,1.8.5-source-port
-AMAT,SP500,2026-12-14,297.2699890136719,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,316.95,350.12,,,,,Applied Materials,Information Technology,,1.8.5-source-port
+AMAT,SP500,2026-12-16,304.8999938964844,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,316.95,350.12,,,,,Applied Materials,Information Technology,,1.8.5-source-port
 AMGN,SP500,2026-12-16,466.9100036621094,READY,2,3S,Bull Trend,Neutral,Waiting,SHORT,469.78,475.81,,,,,Amgen,Health Care,,1.8.5-source-port
 AOS,SP500,2026-12-16,59.709999084472656,READY,2,3S,Bull Trend,Neutral,Bear Micro BOS,SHORT,63.29,65.46,,,,,A. O. Smith,Industrials,,1.8.5-source-port
 APP,SP500,2026-12-16,448.2099914550781,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,346.17,418.77,,,,,AppLovin,Communication Services,,1.8.5-source-port
@@ -151,7 +151,7 @@ GD,SP500,2026-12-16,358.9800109863281,READY,2,2B,Bull Trend,Neutral,Waiting,LONG
 GEN,SP500,2026-12-16,30.3700008392334,READY,2,2B,Bullish Zhongshu,Neutral,Bear Micro BOS,LONG,29.25,30.96,,,,,Gen Digital,Information Technology,,1.8.5-source-port
 HAS,SP500,2026-12-16,117.9000015258789,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,107.55,120.83,,,,,Hasbro,Consumer Discretionary,,1.8.5-source-port
 HSIC,SP500,2026-12-16,84.08000183105469,READY,2,2S,Bearish Zhongshu,Distribution,Waiting,SHORT,83.75,87.13,,,,,Henry Schein,Health Care,,1.8.5-source-port
-HUBB,SP500,2026-12-15,411.9200134277344,READY,2,2B,Bull Trend,Neutral,Bear Micro BOS,LONG,435.91,447.52,,,,,Hubbell Incorporated,Industrials,,1.8.5-source-port
+HUBB,SP500,2026-12-16,420.42999267578125,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,435.91,447.52,,,,,Hubbell Incorporated,Industrials,,1.8.5-source-port
 INVH,SP500,2026-12-16,27.100000381469727,READY,2,2B,Bull Trend,Distribution,Waiting,LONG,26.82,27.08,,,,,Invitation Homes,Real Estate,,1.8.5-source-port
 JCI,SP500,2026-12-16,136.8000030517578,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,143.79,146.09,,,,,Johnson Controls,Industrials,,1.8.5-source-port
 KR,SP500,2026-12-16,67.3499984741211,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,64.81,68.51,,,,,Kroger,Consumer Staples,,1.8.5-source-port
