@@ -35,7 +35,7 @@ CRM,SP500,2026-12-21,155.35000610351562,READY,2,3S,Bear Trend,Neutral,Waiting,SH
 CSCO,SP500,2026-12-21,131.5,READY,2,3B,Bullish Zhongshu,Neutral,Bull Micro BOS,LONG,93.35,102.01,,,,,Cisco,Information Technology,,1.8.5-source-port
 CSX,SP500,2026-12-21,48.099998474121094,READY,2,3S,Bearish Zhongshu,Neutral,Waiting,SHORT,49.06,52.62,,,,,CSX Corporation,Industrials,,1.8.5-source-port
 CTAS,SP500,2026-12-21,223.05999755859375,READY,2,3B,Neutral Zhongshu,Neutral,Waiting,LONG,216.75,224.48,,,,,Cintas,Industrials,,1.8.5-source-port
-CVX,SP500,2026-12-17,196.74000549316406,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,205.34,208.25,,,,,Chevron Corporation,Energy,,1.8.5-source-port
+CVX,SP500,2026-12-21,204.2899932861328,READY,2,3S,Bear Trend,Neutral,Waiting,SHORT,205.34,208.25,,,,,Chevron Corporation,Energy,,1.8.5-source-port
 DGX,SP500,2026-12-21,268.3399963378906,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,262.42,263.19,,,,,Quest Diagnostics,Health Care,,1.8.5-source-port
 DIS,SP500,2026-12-21,130.72999572753906,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,116.13,120.8,,,,,Walt Disney Company (The),Communication Services,,1.8.5-source-port
 DPZ,SP500,2026-12-21,365.7900085449219,READY,2,3B,Bull Trend,Neutral,Waiting,LONG,345.33,365.5,,,,,Domino's,Consumer Discretionary,,1.8.5-source-port
@@ -140,7 +140,7 @@ EXPD,SP500,2026-12-21,199.27000427246094,READY,2,2B,Bull Trend,Neutral,Waiting,L
 GD,SP500,2026-12-21,374.8800048828125,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,371.08,371.94,,,,,General Dynamics,Industrials,,1.8.5-source-port
 GEN,SP500,2026-12-21,32.2599983215332,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,30.04,30.96,,,,,Gen Digital,Information Technology,,1.8.5-source-port
 GWW,SP500,2026-12-21,1421.31005859375,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,1439.39,1457.48,,,,,W. W. Grainger,Industrials,,1.8.5-source-port
-HUBB,SP500,2026-12-21,440.1099853515625,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,435.91,447.52,,,,,Hubbell Incorporated,Industrials,,1.8.5-source-port
+HUBB,SP500,2026-12-22,432.30999755859375,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,435.91,447.52,,,,,Hubbell Incorporated,Industrials,,1.8.5-source-port
 INVH,SP500,2026-12-21,27.1200008392334,READY,2,2B,Bull Trend,Distribution,Waiting,LONG,26.82,27.08,,,,,Invitation Homes,Real Estate,,1.8.5-source-port
 KR,SP500,2026-12-21,67.38999938964844,READY,2,2S,Bullish Zhongshu,Neutral,Waiting,SHORT,64.81,68.51,,,,,Kroger,Consumer Staples,,1.8.5-source-port
 LDOS,SP500,2026-12-21,139.30999755859375,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,130.87,131.64,,,,,Leidos,Industrials,,1.8.5-source-port
