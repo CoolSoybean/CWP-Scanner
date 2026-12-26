@@ -152,7 +152,7 @@ TSCO,SP500,2026-12-24,36.529998779296875,READY,2,2S,Neutral Zhongshu,Neutral,Bul
 TT,SP500,2026-12-24,397.3299865722656,READY,2,2B,Neutral Zhongshu,Neutral,Waiting,LONG,392.4,430.0,,,,,Trane Technologies,Industrials,,1.8.5-source-port
 TYL,SP500,2026-12-24,409.25,READY,2,2S,Neutral Zhongshu,Neutral,Waiting,SHORT,398.81,414.95,,,,,Tyler Technologies,Information Technology,,1.8.5-source-port
 URI,SP500,2026-12-24,1139.31005859375,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,1034.58,1101.41,,,,,United Rentals,Industrials,,1.8.5-source-port
-XYZ,SP500,2026-12-22,74.2699966430664,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,77.23,77.62,,,,,"Block, Inc.",Financials,,1.8.5-source-port
+XYZ,SP500,2026-12-24,74.3499984741211,READY,2,2B,Bearish Zhongshu,Neutral,Waiting,LONG,77.23,77.62,,,,,"Block, Inc.",Financials,,1.8.5-source-port
 A,SP500,2026-12-24,185.35000610351562,WATCH,1,NONE,Bull Trend,Neutral,Waiting,,173.55,176.79,,,,,Agilent Technologies,Health Care,,1.8.5-source-port
 AAPL,SP500,2026-12-24,345.6700134277344,WATCH,1,NONE,Bear Trend,Neutral,Waiting,,343.72,345.62,,,,,Apple Inc.,Information Technology,,1.8.5-source-port
 ABBV,SP500,2026-12-24,292.6199951171875,WATCH,1,NONE,Bullish Zhongshu,Neutral,Waiting,,289.73,291.4,,,,,AbbVie,Health Care,,1.8.5-source-port
