@@ -1,16 +1,16 @@
 {
   "market": "HS300",
-  "started_at": "2026-12-31T16:40:09.215503+00:00",
-  "finished_at": "2026-12-31T16:42:34.625928+00:00",
+  "started_at": "2027-01-01T16:52:46.513425+00:00",
+  "finished_at": "2027-01-01T17:21:54.473570+00:00",
   "constituent_count": 300,
-  "incremental_success": 300,
-  "full_refresh": 0,
+  "incremental_success": 0,
+  "full_refresh": 300,
   "cache_fallback": 0,
   "failed": 0,
-  "download_seconds": 116.137,
+  "download_seconds": 1723.424,
   "valid_symbol_count": 300,
   "newest_market_date": "2026-12-31",
-  "scan_seconds": 10.957,
-  "total_seconds": 145.411,
-  "force_full_download": false
+  "scan_seconds": 22.59,
+  "total_seconds": 1747.96,
+  "force_full_download": true
 }
