@@ -1,31 +1,33 @@
 CWP Daily Scan | SP500
-2026-12-31
+2027-01-01
 
-ENTRY: 7 | READY: 143 | WATCH: 347
+ENTRY: 13 | READY: 140 | WATCH: 344
 
 NEW ENTRY
-ACN  3B  Bear Trend
-HAS  3S  Bear Trend
-APO  2S  Bear Trend
-LMT  2B  Bull Trend
-STZ  2S  Bearish Zhongshu
-CBOE  BRK  Bullish Zhongshu
-CHD  BRK_SHORT  Bearish Zhongshu
+IEX  2S  Bearish Zhongshu
+LII  2S  Bearish Zhongshu
+LOW  2S  Bearish Zhongshu
+TGT  2S  Bearish Zhongshu
+TT  2S  Bearish Zhongshu
+BG  BRK  Bullish Zhongshu
+BXP  BRK_SHORT  Bearish Zhongshu
+CCL  BRK_SHORT  Bull Trend
+EW  BRK_SHORT  Bull Trend
+EXPE  BRK_SHORT  Bear Trend
+FCX  BRK  Bullish Zhongshu
+FERG  BRK_SHORT  Bear Trend
+MGM  BRK_SHORT  Bearish Zhongshu
 
 NEW READY
-AIG  3S  Bear Trend
-AMCR  3S  Bear Trend
-APD  3S  Bear Trend
-BIIB  3B  Bullish Zhongshu
-COP  3B  Bear Trend
-CRH  3S  Bear Trend
-DDOG  3B  Bull Trend
-DVN  3B  Bear Trend
-FLEX  3B  Bull Trend
-HD  3S  Bear Trend
-IBKR  3S  Bull Trend
-LHX  3B  Bull Trend
-MCK  3B  Bear Trend
-MPC  3B  Bear Trend
-PSX  3B  Bullish Zhongshu
-… and 19 more
+BNY  3S  Bear Trend
+CARR  3S  Bear Trend
+IFF  3S  Bear Trend
+PKG  3S  Bear Trend
+RCL  3S  Bearish Zhongshu
+SNA  3S  Bear Trend
+STT  3S  Bear Trend
+TRV  3S  Bear Trend
+XOM  3B  Bear Trend
+ACGL  2S  Bullish Zhongshu
+AON  2S  Bear Trend
+HSY  2S  Bear Trend
