@@ -111,7 +111,7 @@ BKR,SP500,2026-12-31,47.83000183105469,READY,2,2B,Bear Trend,Neutral,Waiting,LON
 BRO,SP500,2026-12-31,72.91000366210938,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,72.89,75.04,,,,,Brown & Brown,Financials,,1.8.5-source-port
 CBRE,SP500,2026-12-31,135.6999969482422,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,133.75,136.97,,,,,CBRE Group,Real Estate,,1.8.5-source-port
 CMS,SP500,2026-12-31,69.4000015258789,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,70.41,71.35,,,,,CMS Energy,Utilities,,1.8.5-source-port
-CNP,SP500,2026-12-30,39.97999954223633,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,39.99,40.36,,,,,CenterPoint Energy,Utilities,,1.8.5-source-port
+CNP,SP500,2026-12-31,39.56999969482422,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,39.99,40.36,,,,,CenterPoint Energy,Utilities,,1.8.5-source-port
 COST,SP500,2026-12-31,1051.3699951171875,READY,2,2S,Bear Trend,Neutral,Waiting,SHORT,1055.39,1059.75,,,,,Costco,Consumer Staples,,1.8.5-source-port
 CRL,SP500,2026-12-31,358.5899963378906,READY,2,2B,Bullish Zhongshu,Neutral,Waiting,LONG,317.78,333.3,,,,,Charles River Laboratories,Health Care,,1.8.5-source-port
 CRWD,SP500,2026-12-31,269.57000732421875,READY,2,2B,Bull Trend,Neutral,Waiting,LONG,222.05,227.5,,,,,CrowdStrike,Information Technology,,1.8.5-source-port
